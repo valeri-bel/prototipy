@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eko Dessert — ПП и веган торты на заказ в Анапе · прототип</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="logo-mark"><i class="ti ti-cake"></i></span><span>Eko Dessert<small>ПП и&nbsp;веган торты · Анапа</small></span></a>
+    <nav class="nav">
+      <a href="#catalog">Торты</a>
+      <a href="#inside">Из&nbsp;чего пеку</a>
+      <a href="#order">Заказ</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn-main" href="#order"><i class="ti ti-brand-whatsapp"></i><span>Заказать торт</span></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker"><i class="ti ti-leaf"></i>Торты на&nbsp;заказ · Варениковская и&nbsp;Анапа</div>
+      <h1>Торт, который можно <em>всем за&nbsp;столом</em></h1>
+      <p class="lead">Пеку без&nbsp;сахара и&nbsp;глютена, без&nbsp;лактозы и&nbsp;яиц, веган. Можно при&nbsp;диабете. Состав торта корректирую под&nbsp;ваш&nbsp;тип питания, с&nbsp;учётом КБЖУ.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#catalog"><i class="ti ti-adjustments-heart"></i>Подобрать торт по&nbsp;составу</a>
+        <a class="btn btn-ghost" href="https://wa.me/79086785594?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>Написать Евгении</a>
+      </div>
+      <div class="facts">
+        <div><i class="ti ti-truck-delivery"></i><b>Доставка в&nbsp;Анапу</b><span>пеку в&nbsp;ст.&nbsp;Варениковской</span></div>
+        <div><i class="ti ti-scale"></i><b>Состав под&nbsp;вас</b><span>с&nbsp;учётом КБЖУ</span></div>
+        <div><i class="ti ti-heart-handshake"></i><b>Можно при&nbsp;диабете</b><span>сироп топинамбура вместо сахара</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="ph ph-big"><i class="ti ti-cake"></i>Фото торта крупно<br><small>лучший кадр из&nbsp;профиля</small></div>
+      <div class="label rv">
+        <div class="label-h">Состав</div>
+        <p>Миндальные бисквиты, кокосовые сливки, сироп топинамбура, клубничный джем</p>
+        <div class="label-free"><span>без&nbsp;сахара</span><span>без&nbsp;пшеницы</span><span>без&nbsp;молока</span><span>без&nbsp;яиц</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="catalog" class="catalog">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker"><i class="ti ti-filter-heart"></i>Подбор</div>
+        <h2>Отметьте, чего <em>нельзя</em>&nbsp;— покажу, что&nbsp;можно</h2>
+      </div>
+      <p>Девять тортов из&nbsp;профиля, составы дословно из&nbsp;описаний. Любой можно пересобрать под&nbsp;ваши ограничения.</p>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="tabs" id="tabs">
+      <button class="on" data-cat="all">Все</button>
+      <button data-cat="vegan">Веган</button>
+      <button data-cat="pp">ПП торты</button>
+      <button data-cat="mini">Мини-торты «Малыши»</button>
+      <button data-cat="moti">Моти</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="need-box" id="moti-need" hidden><i class="ti ti-pencil"></i><div><b>Нужно от&nbsp;вас:</b> моти есть в&nbsp;названии профиля и&nbsp;в&nbsp;актуальном, но&nbsp;вкусов и&nbsp;составов в&nbsp;постах нет.&nbsp;Пришлите список вкусов и&nbsp;фото&nbsp;— сделаю раздел.</div></div>
+    <p class="note">Цены и&nbsp;вес в&nbsp;профиле не&nbsp;указаны&nbsp;— на&nbsp;сайте будут «от&nbsp;…&nbsp;₽ за&nbsp;кг», когда&nbsp;пришлёте прайс.</p>
+  </div>
+</section>
+
+<section id="inside" class="inside">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker"><i class="ti ti-plant-2"></i>Из&nbsp;чего пеку</div>
+        <h2>Чем&nbsp;заменяю <em>сахар, муку и&nbsp;молоко</em></h2>
+      </div>
+      <p>Главный вопрос тех, кто ищет торт без&nbsp;сахара: «а&nbsp;чем&nbsp;тогда сладко?». Ответ&nbsp;— прямо на&nbsp;сайте, словами из&nbsp;ваших постов.</p>
+    </div>
+    <div class="swaps">
+      <div class="swap rv"><div class="was">Белый сахар</div><i class="ti ti-arrow-down"></i><div class="now">Сироп топинамбура</div><span class="src">пост 14.12.2026</span></div>
+      <div class="swap rv"><div class="was">Пшеничная мука</div><i class="ti ti-arrow-down"></i><div class="now">Миндальные бисквиты, цельная мука четырёх видов</div><span class="src">посты 30.06 и&nbsp;14.12.2026</span></div>
+      <div class="swap rv"><div class="was">Молоко и&nbsp;сливки</div><i class="ti ti-arrow-down"></i><div class="now">Кокосовые сливки, кокосовая сгущёнка</div><span class="src">посты 15.09 и&nbsp;14.12.2026</span></div>
+      <div class="swap rv"><div class="was">Яйца</div><i class="ti ti-arrow-down"></i><div class="now">Яблочное пюре в&nbsp;бисквите</div><span class="src">пост 14.12.2026</span></div>
+      <div class="swap rv"><div class="was">Синтетические красители</div><i class="ti ti-arrow-down"></i><div class="now">Питахайя, розовая матча</div><span class="src">посты 30.06 и&nbsp;19.07.2026</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker"><i class="ti ti-clipboard-heart"></i>Заказ</div>
+      <h2>Соберите заказ&nbsp;— <em>он&nbsp;уйдёт в&nbsp;WhatsApp</em></h2>
+      <p class="lead">Евгения сразу видит дату, ограничения и&nbsp;вкус&nbsp;— не&nbsp;нужно переписываться полдня, чтобы&nbsp;просто узнать цену.</p>
+      <div class="need-box"><i class="ti ti-pencil"></i><div><b>Нужно от&nbsp;вас:</b> за&nbsp;сколько дней принимаете заказ, минимальный вес, цена за&nbsp;кг для&nbsp;ПП и&nbsp;веган тортов, цена «Малышей».</div></div>
+    </div>
+    <form class="form rv" id="form">
+      <label>Дата праздника<input type="date" id="f-date" required></label>
+      <label>Повод<select id="f-why"><option>День рождения</option><option>Детский праздник</option><option>Новый год</option><option>Без&nbsp;повода, просто себе</option><option>Другое</option></select></label>
+      <label class="wide">Вкус<select id="f-taste"></select></label>
+      <fieldset class="wide"><legend>Что&nbsp;нельзя</legend><div class="chips small" id="f-free"></div></fieldset>
+      <label class="wide check"><input type="checkbox" id="f-kbju"> Нужен расчёт КБЖУ</label>
+      <label class="wide">Пожелания<textarea id="f-note" rows="3" placeholder="Например: надпись «Маше 5», без орехов, на 8 человек"></textarea></label>
+      <label>Получение<select id="f-get"><option>Доставка в&nbsp;Анапу</option><option>Заберу в&nbsp;Варениковской</option></select></label>
+      <label>Ваше имя<input type="text" id="f-name" placeholder="Как к вам обращаться"></label>
+      <button class="btn btn-main wide" type="submit"><i class="ti ti-brand-whatsapp"></i>Отправить заказ в&nbsp;WhatsApp</button>
+      <div class="preview wide" id="f-preview"></div>
+    </form>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker"><i class="ti ti-message-heart"></i>Отзывы</div>
+        <h2>Что&nbsp;говорят <em>после&nbsp;праздника</em></h2>
+      </div>
+      <p>Сейчас отзывы лежат в&nbsp;сторис «ОТЗЫВЫ» и&nbsp;«отзывы-2»&nbsp;— без&nbsp;Instagram их&nbsp;не&nbsp;увидеть.</p>
+    </div>
+    <div class="revs">
+      <div class="rev ph-rev"><i class="ti ti-quote"></i><p>Здесь будет отзыв из&nbsp;ваших сторис&nbsp;— дословно, с&nbsp;именем и&nbsp;поводом.</p><span>Нужно от&nbsp;вас</span></div>
+      <div class="rev ph-rev"><i class="ti ti-quote"></i><p>Особенно ценны отзывы тех, кому нельзя сахар или&nbsp;глютен: «впервые за&nbsp;годы ела торт».</p><span>Нужно от&nbsp;вас</span></div>
+      <div class="rev ph-rev"><i class="ti ti-quote"></i><p>Скриншоты переписок тоже подойдут&nbsp;— перепечатаем текстом.</p><span>Нужно от&nbsp;вас</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="delivery" class="delivery">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker"><i class="ti ti-map-pin-heart"></i>Доставка</div>
+      <h2>Пеку в&nbsp;Варениковской, <em>привожу в&nbsp;Анапу</em></h2>
+      <ul class="steps">
+        <li><b>1</b><div>Пишете в&nbsp;WhatsApp или&nbsp;собираете заказ на&nbsp;сайте</div></li>
+        <li><b>2</b><div>Евгения уточняет состав под&nbsp;ваше питание и&nbsp;называет цену</div></li>
+        <li><b>3</b><div>Торт приезжает в&nbsp;Анапу к&nbsp;нужной дате</div></li>
+      </ul>
+      <div class="need-box"><i class="ti ti-pencil"></i><div><b>Нужно от&nbsp;вас:</b> стоимость доставки, в&nbsp;какие районы и&nbsp;посёлки возите, можно&nbsp;ли забрать самому.</div></div>
+    </div>
+    <iframe class="rv" src="https://yandex.ru/map-widget/v1/?ll=37.48%2C45.01&z=9&pt=37.6403%2C45.1211%2Cpm2rdm~37.3166%2C44.8949%2Cpm2gnm" title="Варениковская и Анапа на карте" loading="lazy"></iframe>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="kicker"><i class="ti ti-help-circle"></i>Вопросы</div>
+    <h2>Частые <em>вопросы</em></h2>
+    <details open><summary>Правда можно при&nbsp;диабете?</summary><p>Да,&nbsp;так&nbsp;написано в&nbsp;профиле: торты без&nbsp;белого сахара, подсластитель&nbsp;— сироп топинамбура. Состав корректирую под&nbsp;ваш&nbsp;тип питания.</p></details>
+    <details><summary>Можно посчитать КБЖУ?</summary><p>Да,&nbsp;состав подбираю с&nbsp;учётом КБЖУ. <span class="need">Нужно от&nbsp;вас: считаете&nbsp;ли КБЖУ на&nbsp;каждый торт и&nbsp;за&nbsp;доплату&nbsp;ли.</span></p></details>
+    <details><summary>Чем&nbsp;веган торт отличается от&nbsp;ПП?</summary><p>В&nbsp;веган тортах нет&nbsp;молока, яиц, пшеничной муки и&nbsp;белого сахара. В&nbsp;ПП тортах нет&nbsp;белого сахара и&nbsp;пшеничной муки, но&nbsp;может быть творожный или&nbsp;сырный крем.</p></details>
+    <details><summary>Сколько стоит торт?</summary><p><span class="need">Нужно от&nbsp;вас: цена за&nbsp;кг или&nbsp;за&nbsp;торт, минимальный вес.</span></p></details>
+    <details><summary>За&nbsp;сколько дней заказывать?</summary><p><span class="need">Нужно от&nbsp;вас.</span></p></details>
+  </div>
+</section>
+
+<a class="fab" href="https://wa.me/79086785594?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><i class="ti ti-brand-whatsapp"></i></a>
+
+<footer>
+  <div class="wrap">
+    <div>Eko Dessert · Евгения · ПП и&nbsp;веган торты · ст.&nbsp;Варениковская, доставка в&nbsp;Анапу<br>WhatsApp +7&nbsp;908&nbsp;678‑55‑94 · Instagram @eko_dessert_pp<br>Прототип: фото&nbsp;— заглушки, «Нужно от&nbsp;вас»&nbsp;— то,&nbsp;чего нет&nbsp;в&nbsp;открытых данных.</div>
+    <div>Прототип подготовила Валерия Белецкая&nbsp;— разработка сайтов для&nbsp;малого бизнеса</div>
+  </div>
+</footer>
+
+<script src="js/typo.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
