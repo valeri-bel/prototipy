@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-region="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Геннадий Б., сварщик: аргон, полуавтомат, электрод</title>
-<meta name="description" content="Прототип сайта сварщика. 7 лет на производствах Бельгии, ст. Динская, Краснодарский край.">
+<title>Рассвет — сварка нержавейки и серийных деталей</title>
+<meta name="description" content="Прототип сайта сварщика: 7 лет на производствах Бельгии, серийные детали, нержавеющие трубы. Брюссель, Италия, Россия.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
@@ -14,37 +14,54 @@
 <body>
 <header class="top">
   <div class="wrap top__in">
-    <a class="brand" href="index.html"><i class="mark" style="font-style:normal">ГБ</i><span><b>Геннадий&nbsp;Б.</b><span>сварочные работы</span></span></a>
+    <a class="brand" href="index.html">
+      <svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d9772e"/><stop offset=".55" stop-color="#efb54a"/><stop offset="1" stop-color="#f3d27e"/></linearGradient></defs><path d="M8 31a14 14 0 0 1 28 0" fill="url(#lg)"/><path d="M4 31h36" stroke="#ece9e0" stroke-width="2"/><path d="M33 6 23 20" stroke="#ece9e0" stroke-width="3" stroke-linecap="round"/><g stroke="#efb54a" stroke-width="1.6" stroke-linecap="round"><path d="M22 14v-4M15.5 16.5l-2.5-2.5M28.5 16.5l2.5-2.5"/></g></svg>
+      <span><b>Рассвет</b><span data-i18n="brand.sub">сварка · Геннадий&nbsp;Б.</span></span>
+    </a>
     <nav class="nav" aria-label="Разделы">
-      <a href="works.html">Работы</a>
-      <a href="#prices">Цены</a>
-      <a href="#experience">Опыт</a>
-      <a href="#place">Где&nbsp;работаю</a>
+      <a href="works.html" data-i18n="nav.works">Работы</a>
+      <a href="#series" data-i18n="nav.series">Серии</a>
+      <a href="#prices" data-i18n="nav.prices">Цены</a>
+      <a href="#where" data-i18n="nav.where">Где&nbsp;работаю</a>
     </nav>
-    <a class="btn btn--heat" href="#request">Рассчитать работу</a>
+    <div class="region" role="group" aria-label="Регион">
+      <button type="button" data-region-btn="ru" aria-pressed="true">Россия</button>
+      <button type="button" data-region-btn="eu" aria-pressed="false">Europe</button>
+    </div>
+    <a class="btn btn--heat" href="#request" data-i18n="nav.cta">Рассчитать</a>
   </div>
 </header>
+
+<aside class="pipe" id="pipe" aria-label="Разделы страницы">
+  <span class="pipe__body"><span class="pipe__heat" id="pipeHeat"></span></span>
+  <a class="pipe__joint" href="#works"><i></i><span data-i18n="nav.works">Работы</span></a>
+  <a class="pipe__joint" href="#series"><i></i><span data-i18n="nav.series">Серии</span></a>
+  <a class="pipe__joint" href="#experience"><i></i><span data-i18n="nav.exp">Опыт</span></a>
+  <a class="pipe__joint" href="#prices"><i></i><span data-i18n="nav.prices">Цены</span></a>
+  <a class="pipe__joint" href="#where"><i></i><span data-i18n="nav.where">Где&nbsp;работаю</span></a>
+  <a class="pipe__joint" href="#request"><i></i><span data-i18n="nav.cta">Рассчитать</span></a>
+</aside>
 
 <main>
 <section class="hero">
   <div class="hero__grid">
     <div class="hero__txt">
-      <p class="tag">Сварщик · Электрод, полуавтомат, аргон</p>
-      <h1>7 лет на&nbsp;производствах Бельгии. <em>Теперь варю на&nbsp;Кубани</em></h1>
-      <p class="hero__lead">Сварочные работы любой сложности: от&nbsp;стыка трубы до&nbsp;нержавеющих трубопроводов, фланцев и&nbsp;компенсаторов.</p>
+      <p class="tag" data-i18n="hero.tag">Аргон · нержавейка · серийные детали</p>
+      <h1 data-i18n="hero.h1">7 лет варил на&nbsp;заводах Бельгии. <em>Теперь беру заказы сам</em></h1>
+      <p class="hero__lead" data-i18n="hero.lead">Там мои швы в&nbsp;основном проверяли рентгеном. Сейчас варю серийные детали от&nbsp;20&nbsp;штук, трубопроводы из&nbsp;нержавейки и&nbsp;чёрной стали, гибкие рукава и&nbsp;компенсаторы.</p>
       <div class="hero__btns">
-        <a class="btn btn--heat" href="#request">Отправить чертёж или&nbsp;фото</a>
-        <a class="btn btn--line" href="works.html">Смотреть работы</a>
+        <a class="btn btn--heat" href="#request" data-i18n="hero.btn1">Отправить чертёж или&nbsp;фото</a>
+        <a class="btn btn--line" href="works.html" data-i18n="hero.btn2">Смотреть работы</a>
       </div>
       <ul class="hero__facts">
-        <li><b>от&nbsp;1&nbsp;600&nbsp;₽</b><span>цена услуги в&nbsp;профиле</span></li>
-        <li><b>ст. Динская</b><span>Краснодарский край</span></li>
-        <li><b>Паспорт проверен</b><span>сервисом Профи.ру</span></li>
+        <li><b data-i18n="hero.f1b">от&nbsp;500&nbsp;₽ за&nbsp;дюйм</b><span data-i18n="hero.f1s">шва на&nbsp;больших объёмах</span></li>
+        <li><b data-i18n="hero.f2b">серии от&nbsp;20 шт.</b><span data-i18n="hero.f2s">до&nbsp;1000–2000 деталей</span></li>
+        <li><b data-i18n="hero.f3b">Брюссель</b><span data-i18n="hero.f3s">Бельгия · Италия · Россия</span></li>
       </ul>
     </div>
     <div class="hero__img">
       <img src="img/work/054.jpg" alt="Кольцевой сварной шов на фланце крупным планом" fetchpriority="high">
-      <span class="hero__cap">Альбом «Фланцы»</span>
+      <span class="hero__cap" data-i18n="hero.cap">Альбом «Фланцы»</span>
     </div>
   </div>
 </section>
@@ -52,29 +69,45 @@
 
 <section class="wrap">
   <div class="nums">
-    <div class="num"><b>7 лет</b><span>на&nbsp;различных производствах Бельгии</span></div>
-    <div class="num"><b>3 вида</b><span>сварки: электрод, полуавтомат, аргон</span></div>
-    <div class="num"><b>174 фото</b><span>работ в&nbsp;12 альбомах на&nbsp;Профи.ру</span></div>
-    <div class="num"><b>0,5–2 мм</b><span>тонкостенный металл, отдельный альбом работ</span></div>
+    <div class="num"><b data-i18n="num.1b">7 лет</b><span data-i18n="num.1s">на&nbsp;производствах Бельгии</span></div>
+    <div class="num"><b data-i18n="num.2b">3 страны</b><span data-i18n="num.2s">мастерские в&nbsp;Бельгии, Италии и&nbsp;России</span></div>
+    <div class="num"><b data-i18n="num.3b">2000 деталей</b><span data-i18n="num.3s">в&nbsp;серии могу взять в&nbsp;работу</span></div>
+    <div class="num"><b data-i18n="num.4b">174 фото</b><span data-i18n="num.4s">работ в&nbsp;12 альбомах</span></div>
+  </div>
+</section>
+
+<section class="sec" id="works" data-pipe>
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="tag" data-i18n="works.tag">Что&nbsp;я&nbsp;варю</p><h2 data-i18n="works.h2">Работы по&nbsp;разделам, а&nbsp;не&nbsp;общая лента</h2></div>
+      <p data-i18n="works.p">Выберите задачу, похожую на&nbsp;вашу: в&nbsp;каждом альбоме швы крупным планом.</p>
+    </div>
+    <div class="works" id="featured"></div>
+    <div class="more"><a class="btn btn--line" href="works.html" data-i18n="works.all">Все&nbsp;12 альбомов</a></div>
+  </div>
+</section>
+
+<section class="sec dark" id="series" data-pipe>
+  <div class="wrap series">
+    <div class="rv">
+      <p class="tag" data-i18n="series.tag">Серийное производство</p>
+      <h2 class="h2" data-i18n="series.h2">Больше всего люблю серии</h2>
+      <p class="series__lead" data-i18n="series.p">От&nbsp;100 штук, минимум от&nbsp;20. Мелкий разовый ремонт&nbsp;— не&nbsp;мой&nbsp;профиль.</p>
+    </div>
+    <ul class="series__list rv">
+      <li><b data-i18n="series.1b">Свой позиционный манипулятор</b><span data-i18n="series.1s">вращающийся стол для&nbsp;кольцевых швов, свой сварочный аппарат и&nbsp;ленточная пила.</span></li>
+      <li><b data-i18n="series.2b">Заводской опыт</b><span data-i18n="series.2s">в&nbsp;Witzenmann варил серийные детали для&nbsp;заказчиков вроде Atlas Copco.</span></li>
+      <li><b data-i18n="series.3b">В&nbsp;любой день недели</b><span data-i18n="series.3s">заказы беру и&nbsp;в&nbsp;субботу, и&nbsp;в&nbsp;воскресенье.</span></li>
+      <li><b data-i18n="series.4b">Сталь, нержавейка, алюминий</b><span data-i18n="series.4s">в&nbsp;том числе сочетания стали с&nbsp;алюминием.</span></li>
+    </ul>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="head rv">
-      <div><p class="tag">Что&nbsp;я&nbsp;варю</p><h2>Работы по&nbsp;разделам, а&nbsp;не&nbsp;общая лента</h2></div>
-      <p>Выберите похожую задачу: в&nbsp;каждом разделе снимки швов и&nbsp;цены на&nbsp;подходящие услуги.</p>
-    </div>
-    <div class="works" id="featured"></div>
-    <div class="more"><a class="btn btn--line" href="works.html">Все&nbsp;12 альбомов</a></div>
-  </div>
-</section>
-
-<section class="sec dark">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="tag">Шов крупным планом</p><h2>По&nbsp;шву видно, кто&nbsp;варил</h2></div>
-      <p>Снимки из&nbsp;профиля на&nbsp;Профи.ру: нержавейка, фланцы, отводы.</p>
+      <div><p class="tag" data-i18n="macro.tag">Шов крупным планом</p><h2 data-i18n="macro.h2">По&nbsp;шву видно, кто&nbsp;варил</h2></div>
+      <p data-i18n="macro.p">Снимки из&nbsp;профиля: нержавейка, фланцы, отводы.</p>
     </div>
     <div class="macro rv">
       <figure><img loading="lazy" src="img/work/041.jpg" alt="Сварной шов рукава на фланце"></figure>
@@ -86,124 +119,149 @@
   </div>
 </section>
 
-<section class="sec" id="experience">
+<section class="sec" id="experience" data-pipe>
   <div class="wrap exp">
     <div class="exp__p rv">
       <img loading="lazy" src="img/portrait.jpg" alt="Геннадий, сварщик, в сварочной маске">
-      <p class="exp__sign">Геннадий&nbsp;Б., сварщик, самозанятый</p>
+      <p class="exp__sign">Геннадий&nbsp;Б.</p>
     </div>
     <div class="rv">
-      <p class="tag">Опыт</p>
-      <p class="quote">Опыт работы 7 лет на&nbsp;различных производствах Бельгии. Сертифицирован по&nbsp;европейскому&nbsp;образцу.</p>
+      <p class="tag" data-i18n="exp.tag">Опыт</p>
+      <p class="quote" data-i18n="exp.quote">На&nbsp;этих заводах мои швы в&nbsp;основном проверяли рентгеном.</p>
       <div class="ledger">
-        <h3>Производства</h3>
+        <h3 data-i18n="exp.h3a">Заводы в&nbsp;Бельгии</h3>
         <ul>
-          <li><b>Witzenmann</b><span>2020–2022</span></li>
-          <li><b>CREON</b></li>
-          <li><b>TOTAL</b></li>
-          <li><b>VYNOVA</b></li>
+          <li><b>Indaver</b><span class="lg" data-i18n="exp.c1">сжигание химических отходов: металлические и&nbsp;пластиковые трубы от&nbsp;1 до&nbsp;6″</span></li>
+          <li><b>Witzenmann</b><span class="lg" data-i18n="exp.c2">серийные детали на&nbsp;позиционном манипуляторе: сталь, нержавейка, алюминий</span></li>
+          <li><b>Creon</b><span class="lg" data-i18n="exp.c3">гибкие трубы и&nbsp;гофра: водопровод, пищевые, нефтехимические и&nbsp;медицинские линии</span></li>
+          <li><b>TOTAL</b><span class="lg" data-i18n="exp.c4">нефтехимия</span></li>
+          <li><b>Vynova</b><span class="lg" data-i18n="exp.c5">химическое производство</span></li>
         </ul>
       </div>
       <div class="ledger">
-        <h3>Обучение и&nbsp;сертификаты</h3>
+        <h3 data-i18n="exp.h3b">Обучение и&nbsp;документы</h3>
         <ul>
-          <li><b>STW metaalbad Antwerpen</b><span>2020</span></li>
-          <li><b>VCA diploma</b><span>2020</span></li>
-          <li><b>APRAGAZ</b><span>2021</span></li>
-          <li><b>9 сертификатов от&nbsp;компании VCL/CPS</b><span>2022</span></li>
+          <li><b>VCA diploma</b><span data-i18n="exp.d1">действует до&nbsp;2030</span></li>
+          <li><b data-i18n="exp.d2b">Сварщик 6 разряда</b><span data-i18n="exp.d2">Россия, ручная дуговая сварка</span></li>
+          <li><b data-i18n="exp.d3">Курсы в&nbsp;Антверпене: STW metaalbad, APRAGAZ, VCL/CPS</b><span data-i18n="exp.d3s">восстанавливаются по&nbsp;запросу работодателя</span></li>
         </ul>
       </div>
-      <div class="need"><b>Нужно от&nbsp;вас</b>Сканы сертификатов и&nbsp;аттестация НАКС, если&nbsp;она&nbsp;есть: её&nbsp;часто спрашивают на&nbsp;российских производствах.</div>
+      <div class="need"><b>Нужно от&nbsp;вас</b>Сканы VCA и&nbsp;удостоверения, резюме на&nbsp;нидерландском и&nbsp;полное имя для&nbsp;подписи.</div>
     </div>
   </div>
 </section>
 
-<section class="sec dark" id="prices">
+<section class="sec dark" id="prices" data-pipe>
   <div class="wrap">
     <div class="head rv">
-      <div><p class="tag">Цены</p><h2>Цена видна до&nbsp;звонка</h2></div>
-      <p>Выберите услугу и&nbsp;количество, чтобы&nbsp;получить ориентир. Точную сумму назову по&nbsp;фото или&nbsp;чертежу.</p>
+      <div><p class="tag" data-i18n="price.tag">Цены</p><h2 data-i18n="price.h2">Цена за&nbsp;дюйм шва</h2></div>
+      <p data-i18n="price.p">Чем&nbsp;больше объём, тем&nbsp;дешевле дюйм. Точную сумму и&nbsp;срок назову по&nbsp;чертежу или&nbsp;фото.</p>
     </div>
-    <div class="prices">
+    <div class="prices only-ru">
       <div class="rv">
-        <table class="ptable"><tbody id="priceTable"></tbody></table>
-        <p class="pnote">Цены указаны в&nbsp;профиле на&nbsp;Профи.ру, ноябрь 2026.</p>
+        <table class="ptable ptable--tiers">
+          <thead><tr><th>Объём заказа</th><th>Нержавейка 2&nbsp;мм</th><th>Чёрная труба</th></tr></thead>
+          <tbody id="tiers"></tbody>
+        </table>
+        <p class="pnote">Цена за&nbsp;один дюйм шва тонкостенной трубы. Чёрная труба на&nbsp;15&nbsp;% дешевле. Выезд: при&nbsp;небольшом объёме оплачивается отдельно, при&nbsp;большом&nbsp;— за&nbsp;мой&nbsp;счёт. Обучение сварке&nbsp;— 3&nbsp;000&nbsp;₽ за&nbsp;час.</p>
       </div>
       <form class="calc rv" onsubmit="return false" aria-label="Расчёт стоимости">
         <h3>Прикинуть сумму</h3>
-        <label class="f"><span>Что&nbsp;нужно</span><select id="calcService"></select></label>
-        <div class="f"><span id="calcLabel">Сколько</span>
+        <label class="f"><span>Материал</span><select id="calcMat"><option value="ss">Нержавейка, стенка 2 мм</option><option value="black">Чёрная труба</option></select></label>
+        <div class="f"><span id="calcLabel">Сколько дюймов шва</span>
           <div class="stepper">
-            <button type="button" data-step="-1" aria-label="Меньше">−</button>
-            <input id="calcQty" type="number" min="1" max="500" value="4" aria-labelledby="calcLabel">
-            <button type="button" data-step="1" aria-label="Больше">+</button>
+            <button type="button" data-step="-10" aria-label="Меньше на 10">−</button>
+            <input id="calcQty" type="number" min="1" value="120" aria-labelledby="calcLabel">
+            <button type="button" data-step="10" aria-label="Больше на 10">+</button>
           </div>
         </div>
-        <div class="sum"><small>Ориентир по&nbsp;ценам профиля</small><b id="calcSum">0&nbsp;₽</b><small id="calcUnit"></small></div>
+        <div class="sum"><small>Ориентир</small><b id="calcSum">0&nbsp;₽</b><small id="calcUnit"></small></div>
         <a class="btn btn--heat" href="#request">Уточнить по&nbsp;чертежу</a>
       </form>
+    </div>
+    <div class="eu-price only-eu rv">
+      <b data-i18n="price.eu">Цены в&nbsp;евро&nbsp;— по&nbsp;запросу</b>
+      <a class="btn btn--heat" href="#request" data-i18n="hero.btn1">Отправить чертёж или&nbsp;фото</a>
     </div>
   </div>
 </section>
 
-<section class="sec" id="request">
+<section class="sec" id="where" data-pipe>
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="tag" data-i18n="where.tag">Где&nbsp;работаю</p><h2 data-i18n="where.h2">База в&nbsp;Брюсселе, три мастерские</h2></div>
+      <p data-i18n="where.travel">Выезд: при&nbsp;небольшом объёме оплачивается отдельно, при&nbsp;большом&nbsp;— за&nbsp;мой&nbsp;счёт.</p>
+    </div>
+    <div class="bases rv">
+      <div class="base"><span class="base__pin">BE</span><b data-i18n="where.1b">Брюссель, Бельгия</b><p data-i18n="where.1s">Основная база и&nbsp;мастерская. На&nbsp;машине по&nbsp;всей Бельгии, в&nbsp;радиусе 200 км.</p></div>
+      <div class="base"><span class="base__pin">IT</span><b data-i18n="where.2b">Марке, Италия</b><p data-i18n="where.2s">Свой гараж-мастерская рядом с&nbsp;Сан-Бенедетто-дель-Тронто.</p></div>
+      <div class="base"><span class="base__pin">RU</span><b data-i18n="where.3b">Анапа, Россия</b><p data-i18n="where.3s">Мастерская. Под&nbsp;хороший большой проект приезжаю в&nbsp;Россию на&nbsp;неделю.</p></div>
+      <div class="base base--soft"><span class="base__pin">NL</span><b data-i18n="where.4b">Нидерланды</b><p data-i18n="where.4s">Интересна долгая работа на&nbsp;хорошем предприятии.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tight" id="faq">
+  <div class="wrap faq">
+    <div class="rv"><p class="tag" data-i18n="faq.tag">Вопросы</p><h2 class="h2" data-i18n="faq.h2">Что&nbsp;спрашивают перед&nbsp;заказом</h2></div>
+    <div class="rv">
+      <details open><summary data-i18n="faq.q1">Как&nbsp;быстро сделаете?</summary><p data-i18n="faq.a1">Срок назову вместе с&nbsp;ценой, когда&nbsp;увижу чертёж и&nbsp;объём. Заказы принимаю в&nbsp;любые дни, в&nbsp;том числе в&nbsp;выходные.</p></details>
+      <details><summary data-i18n="faq.q2">Как&nbsp;оплатить?</summary><p data-i18n="faq.a2">В&nbsp;России работаю как&nbsp;самозанятый. В&nbsp;Бельгии и&nbsp;Италии оформление сейчас в&nbsp;процессе.</p></details>
+      <details><summary data-i18n="faq.q3">Выезд платный?</summary><p data-i18n="faq.a3">При&nbsp;небольшом объёме выезд оплачивается отдельно. При&nbsp;большом объёме дорогу беру на&nbsp;себя.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="request" data-pipe>
   <div class="wrap req">
     <div class="rv">
-      <p class="tag">Заявка</p>
-      <h2 style="font-size:clamp(38px,4.2vw,62px);margin-top:12px">Пришлите фото или&nbsp;чертёж</h2>
+      <p class="tag" data-i18n="req.tag">Заявка</p>
+      <h2 class="h2" data-i18n="req.h2">Пришлите фото или&nbsp;чертёж</h2>
       <ol class="steps">
-        <li><div><b>Опишите задачу</b><span>Что&nbsp;варить, какой металл и&nbsp;толщина, сколько швов.</span></div></li>
-        <li><div><b>Приложите фото или&nbsp;чертёж</b><span>По&nbsp;ним видно доступ к&nbsp;шву и&nbsp;требования к&nbsp;внешнему виду.</span></div></li>
-        <li><div><b>Получите цену и&nbsp;срок</b><span>Заодно договоримся, где&nbsp;и&nbsp;когда&nbsp;работать.</span></div></li>
+        <li><div><b data-i18n="req.s1b">Опишите задачу</b><span data-i18n="req.s1s">Что&nbsp;варить, какой металл и&nbsp;толщина, сколько деталей или&nbsp;швов.</span></div></li>
+        <li><div><b data-i18n="req.s2b">Приложите фото или&nbsp;чертёж</b><span data-i18n="req.s2s">По&nbsp;ним видно доступ к&nbsp;шву и&nbsp;требования к&nbsp;внешнему виду.</span></div></li>
+        <li><div><b data-i18n="req.s3b">Получите цену и&nbsp;срок</b><span data-i18n="req.s3s">Заявка сразу придёт мне в&nbsp;мессенджер.</span></div></li>
       </ol>
-      <div class="need" style="margin-top:26px"><b>Нужно от&nbsp;вас</b>Телефон, мессенджеры и&nbsp;2–3 отзыва заказчиков: на&nbsp;Профи.ру их&nbsp;пока нет,&nbsp;профиль открыт в&nbsp;августе 2026.</div>
+      <div class="contact">
+        <span class="only-eu"><b data-i18n="contact.label">WhatsApp</b> <a href="https://wa.me/32466441566">+32&nbsp;466 44 15 66</a></span>
+        <span class="only-ru"><b>MAX</b> <span class="need need--inline">Нужно от&nbsp;вас: номер для&nbsp;MAX</span></span>
+      </div>
     </div>
     <div class="rv">
       <form class="form" id="requestForm">
         <div class="fgrid">
-          <label class="f wide"><span>Что&nbsp;нужно сварить</span><textarea required placeholder="Например: 6 стыков трубы из нержавейки, диаметр 57 мм"></textarea></label>
-          <label class="f"><span>Вид сварки</span><select><option>Посоветуйте вы</option><option>Аргон</option><option>Полуавтомат</option><option>Электрод</option></select></label>
-          <label class="f"><span>Материал</span><select><option>Нержавеющая сталь</option><option>Чёрный металл</option><option>Другой или&nbsp;не&nbsp;знаю</option></select></label>
-          <label class="f"><span>Толщина металла, мм</span><input inputmode="decimal" placeholder="2"></label>
-          <label class="f"><span>Количество швов или&nbsp;стыков</span><input inputmode="numeric" placeholder="6"></label>
-          <label class="f"><span>Где&nbsp;выполнять</span><select><option>Выезд на&nbsp;объект</option><option>Привезу деталь</option></select></label>
-          <label class="f"><span>Когда&nbsp;нужно</span><select><option>В&nbsp;ближайшие дни</option><option>В&nbsp;течение месяца</option><option>Пока прицениваюсь</option></select></label>
-          <label class="f wide upload"><input id="file" type="file" multiple accept="image/*,.pdf,.dwg"><span aria-hidden="true">+</span><span id="fileName">Фото или&nbsp;чертёж</span></label>
+          <label class="f wide"><span data-i18n="f.what">Что&nbsp;нужно сварить</span><textarea required data-i18n-ph="f.what.ph" placeholder="Например: 200 узлов из нержавеющей трубы Ø 57 мм, стенка 2 мм"></textarea></label>
+          <label class="f"><span data-i18n="f.type">Вид сварки</span><select><option data-i18n="f.type.o1">Посоветуйте вы</option><option data-i18n="f.type.o2">Аргон</option><option data-i18n="f.type.o3">Полуавтомат</option><option data-i18n="f.type.o4">Электрод</option></select></label>
+          <label class="f"><span data-i18n="f.mat">Материал</span><select><option data-i18n="f.mat.o1">Нержавеющая сталь</option><option data-i18n="f.mat.o2">Чёрный металл</option><option data-i18n="f.mat.o3">Алюминий</option><option data-i18n="f.mat.o4">Другой или&nbsp;не&nbsp;знаю</option></select></label>
+          <label class="f"><span data-i18n="f.thick">Толщина стенки, мм</span><input inputmode="decimal" placeholder="2"></label>
+          <label class="f"><span data-i18n="f.qty">Количество деталей или&nbsp;швов</span><input inputmode="numeric" placeholder="200"></label>
+          <label class="f"><span data-i18n="f.where">Где&nbsp;выполнять</span><select><option data-i18n="f.where.o1">На&nbsp;вашем объекте</option><option data-i18n="f.where.o2">В&nbsp;моей мастерской</option></select></label>
+          <label class="f"><span data-i18n="f.when">Когда&nbsp;нужно</span><select><option data-i18n="f.when.o1">В&nbsp;ближайшие дни</option><option data-i18n="f.when.o2">В&nbsp;течение месяца</option><option data-i18n="f.when.o3">Пока прицениваюсь</option></select></label>
+          <label class="f wide upload"><input id="file" type="file" multiple accept="image/*,.pdf,.dwg"><span aria-hidden="true">+</span><span id="fileName" data-i18n="f.file">Фото или&nbsp;чертёж</span></label>
           <span class="wide" style="height:16px"></span>
-          <label class="f"><span>Имя</span><input required autocomplete="name"></label>
-          <label class="f"><span>Телефон</span><input required type="tel" autocomplete="tel" placeholder="+7"></label>
+          <label class="f"><span data-i18n="f.name">Имя</span><input required autocomplete="name"></label>
+          <label class="f"><span data-i18n="f.phone">Телефон или&nbsp;MAX</span><input required type="tel" autocomplete="tel" placeholder="+7"></label>
         </div>
-        <button class="btn btn--heat" type="submit">Отправить заявку</button>
-        <small>Это&nbsp;прототип: форма ничего не&nbsp;отправляет.</small>
+        <button class="btn btn--heat" type="submit" data-i18n="f.send">Отправить заявку</button>
+        <small data-i18n="f.note">Это&nbsp;прототип: форма ничего не&nbsp;отправляет.</small>
       </form>
       <div class="done" id="formDone" tabindex="-1" hidden>
-        <h3>Заявка принята</h3>
-        <p>На&nbsp;рабочем сайте она&nbsp;сразу придёт Геннадию в&nbsp;мессенджер вместе с&nbsp;фото и&nbsp;чертежами.</p>
+        <h3 data-i18n="done.h">Заявка принята</h3>
+        <p data-i18n="done.p">На&nbsp;рабочем сайте она&nbsp;сразу придёт Геннадию в&nbsp;мессенджер вместе с&nbsp;фото и&nbsp;чертежами.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="wrap sec--tight" id="place" style="padding-top:0">
-  <div class="place rv">
-    <div class="place__t">
-      <p class="tag" style="color:var(--straw)">Где&nbsp;работаю</p>
-      <h2>Станица Динская, Краснодарский край</h2>
-      <p>Рядом с&nbsp;Краснодаром.</p>
-      <div class="need" style="color:var(--on-dark)"><b>Нужно от&nbsp;вас</b>Район выезда: в&nbsp;профиле указаны Москва и&nbsp;область, а&nbsp;регион и&nbsp;адрес на&nbsp;Кубани. И&nbsp;есть&nbsp;ли мастерская, куда&nbsp;можно привезти деталь.</div>
-    </div>
-    <iframe title="Станица Динская на карте" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=39.2285%2C45.2170&z=11&pt=39.2285,45.2170,pm2orl"></iframe>
   </div>
 </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <span>Прототип сайта. Данные и&nbsp;фото из&nbsp;профиля на&nbsp;Профи.ру, сбор 9 ноября 2026 года. Форма не&nbsp;отправляет заявки.</span>
-    <span>Подготовила Валерия Белецкая</span>
+    <span data-i18n="foot.proto">Прототип сайта. Фото из&nbsp;профиля на&nbsp;Профи.ру, данные из&nbsp;брифа от&nbsp;15 декабря 2026 года. Форма не&nbsp;отправляет заявки.</span>
+    <span data-i18n="foot.by">Подготовила Валерия Белецкая</span>
   </div>
 </footer>
 <script src="js/typo.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 </body>

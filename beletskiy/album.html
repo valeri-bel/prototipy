@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-region="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Альбом работ | Геннадий Б., сварщик</title>
+<title>Альбом работ | Рассвет, сварка</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
@@ -13,20 +13,27 @@
 <body>
 <header class="top">
   <div class="wrap top__in">
-    <a class="brand" href="index.html"><i class="mark" style="font-style:normal">ГБ</i><span><b>Геннадий&nbsp;Б.</b><span>сварочные работы</span></span></a>
+    <a class="brand" href="index.html">
+      <svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d9772e"/><stop offset=".55" stop-color="#efb54a"/><stop offset="1" stop-color="#f3d27e"/></linearGradient></defs><path d="M8 31a14 14 0 0 1 28 0" fill="url(#lg)"/><path d="M4 31h36" stroke="#ece9e0" stroke-width="2"/><path d="M33 6 23 20" stroke="#ece9e0" stroke-width="3" stroke-linecap="round"/><g stroke="#efb54a" stroke-width="1.6" stroke-linecap="round"><path d="M22 14v-4M15.5 16.5l-2.5-2.5M28.5 16.5l2.5-2.5"/></g></svg>
+      <span><b>Рассвет</b><span data-i18n="brand.sub">сварка · Геннадий&nbsp;Б.</span></span>
+    </a>
     <nav class="nav" aria-label="Разделы">
-      <a href="works.html">Работы</a>
-      <a href="index.html#prices">Цены</a>
-      <a href="index.html#experience">Опыт</a>
-      <a href="index.html#place">Где&nbsp;работаю</a>
+      <a href="works.html" data-i18n="nav.works">Работы</a>
+      <a href="index.html#series" data-i18n="nav.series">Серии</a>
+      <a href="index.html#prices" data-i18n="nav.prices">Цены</a>
+      <a href="index.html#where" data-i18n="nav.where">Где&nbsp;работаю</a>
     </nav>
-    <a class="btn btn--heat" href="index.html#request">Рассчитать работу</a>
+    <div class="region" role="group" aria-label="Регион">
+      <button type="button" data-region-btn="ru" aria-pressed="true">Россия</button>
+      <button type="button" data-region-btn="eu" aria-pressed="false">Europe</button>
+    </div>
+    <a class="btn btn--heat" href="index.html#request" data-i18n="nav.cta">Рассчитать</a>
   </div>
 </header>
 <main id="album">
   <section class="pagehead">
     <div class="wrap">
-      <a class="back" href="works.html">← Все&nbsp;работы</a>
+      <a class="back" href="works.html" data-i18n="pa.back">← Все&nbsp;работы</a>
       <h1 id="aName"></h1>
       <p><span id="aNote"></span> <span id="aCount"></span></p>
     </div>
@@ -36,17 +43,17 @@
     <div class="wrap alb">
       <div class="phs" id="aPhotos"></div>
       <aside class="side">
-        <h3>Цены на&nbsp;услуги</h3>
-        <ul class="slist" id="aPrices"></ul>
-        <h3>Виды работ в&nbsp;профиле</h3>
+        <h3 data-i18n="pa.price">Цена</h3>
+        <p class="aprice" data-i18n="pa.pricetext">За&nbsp;дюйм шва: от&nbsp;700&nbsp;₽ на&nbsp;малых объёмах до&nbsp;500&nbsp;₽ от&nbsp;100&nbsp;дюймов. Точную сумму назову по&nbsp;чертежу.</p>
+        <h3 data-i18n="pa.tags">Виды работ в&nbsp;профиле</h3>
         <ul class="tlist" id="aTags"></ul>
-        <a class="btn btn--heat" href="index.html#request">Рассчитать похожую работу</a>
+        <a class="btn btn--heat" href="index.html#request" data-i18n="pa.cta">Рассчитать похожую работу</a>
       </aside>
     </div>
   </section>
   <section class="sec--tight" style="padding-top:0">
     <div class="wrap">
-      <div class="head"><div><p class="tag">Ещё&nbsp;работы</p></div></div>
+      <div class="head"><div><p class="tag" data-i18n="pa.more">Ещё&nbsp;работы</p></div></div>
       <div class="works" id="aMore"></div>
     </div>
   </section>
@@ -60,11 +67,12 @@
 </div>
 <footer class="foot">
   <div class="wrap foot__in">
-    <span>Прототип сайта. Данные и&nbsp;фото из&nbsp;профиля на&nbsp;Профи.ру, сбор 9 ноября 2026 года.</span>
-    <span>Подготовила Валерия Белецкая</span>
+    <span data-i18n="foot.proto">Прототип сайта. Фото из&nbsp;профиля на&nbsp;Профи.ру, данные из&nbsp;брифа от&nbsp;15 декабря 2026 года. Форма не&nbsp;отправляет заявки.</span>
+    <span data-i18n="foot.by">Подготовила Валерия Белецкая</span>
   </div>
 </footer>
 <script src="js/typo.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 </body>
