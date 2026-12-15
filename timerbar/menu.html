@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Меню и цены — Timer, Анапа · прототип</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg class="dial" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="22" r="15" stroke="#D29A4A" stroke-width="2.4"/><path d="M20 22V13M20 22l6 4" stroke="#F2E9DA" stroke-width="2.4" stroke-linecap="round"/><path d="M16 3h8M20 3v4" stroke="#D29A4A" stroke-width="2.4" stroke-linecap="round"/></svg>Timer</a>
+    <nav class="nav">
+      <a href="index.html#zones-sec">Где&nbsp;сидеть</a>
+      <a href="menu.html" class="on">Меню</a>
+      <a href="banket.html">Банкеты</a>
+      <a href="index.html#delivery">Доставка</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+    <a class="tel" href="tel:+79184990101">+7&nbsp;918&nbsp;499-01-01</a>
+    <a class="btn btn-main" href="index.html#book">Забронировать</a>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Меню и&nbsp;цены</span>
+    <h1 style="margin:14px 0 16px">Гриль, пицца, вок и&nbsp;закуски к&nbsp;пиву</h1>
+    <p class="lead">Это&nbsp;выборка&nbsp;— по&nbsp;3–4 блюда из&nbsp;каждого раздела, с&nbsp;весом и&nbsp;ценой из&nbsp;меню на&nbsp;Яндекс Картах (обновлено 7 октября). На&nbsp;сайте будет всё меню, и&nbsp;вы&nbsp;будете обновлять его&nbsp;сами.</p>
+  </div>
+</div>
+
+<div class="toolbar">
+  <div class="wrap">
+    <label class="search"><i class="ti ti-search"></i><input id="q" type="search" placeholder="Найти блюдо: баклажан, креветки, пепперони…" aria-label="Поиск по меню"></label>
+    <div class="chips">
+      <button class="chip on" data-t="all" type="button">Всё</button>
+      <button class="chip" data-t="share" type="button">На&nbsp;компанию</button>
+      <button class="chip" data-t="beer" type="button">К&nbsp;пиву</button>
+      <button class="chip" data-t="light" type="button">Полегче</button>
+      <button class="chip" data-t="sea" type="button">Морепродукты</button>
+      <button class="chip" data-t="hit" type="button">Хвалят гости</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="need" style="margin-bottom:36px"><i class="ti ti-pencil"></i><div><b>Нужно от&nbsp;вас:</b> полное меню с&nbsp;барной картой и&nbsp;фото блюд. И&nbsp;кто будет отмечать стоп-лист: в&nbsp;отзывах гости пишут, что&nbsp;часть блюд из&nbsp;меню не&nbsp;было&nbsp;— на&nbsp;сайте такие блюда можно скрывать одной галочкой.</div></div>
+  <div id="menu"></div>
+  <div class="empty">Ничего не&nbsp;нашлось. Попробуйте другое слово или&nbsp;сбросьте фильтр.</div>
+</main>
+
+<div class="tray"><div><b>0&nbsp;₽</b><small>0 блюд</small></div><a class="btn btn-main" href="index.html#book">Забронировать с&nbsp;этим</a></div>
+
+<footer>
+  <div class="wrap">
+    <div>Timer · ресторан-бар · Анапа · <a href="tel:+79184990101">+7&nbsp;(918)&nbsp;499‑01‑01</a><br>Прототип: фото&nbsp;— заглушки, цены&nbsp;— из&nbsp;меню на&nbsp;Яндекс Картах от&nbsp;7 октября.</div>
+    <div>Прототип подготовила Валерия Белецкая&nbsp;— разработка сайтов для&nbsp;малого бизнеса</div>
+  </div>
+</footer>
+
+<script src="js/typo.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
