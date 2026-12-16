@@ -4,39 +4,33 @@
 <meta charset="UTF-8"><meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Смета мероприятия — Шатер23</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Аренда шатров, мебели и оборудования для мероприятий в Краснодарском крае. Шатёр-павильон 34 м² под ключ — 13 000 ₽, доставка по Краснодару — 1 000 ₽.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-page="smeta">
+<body>
 <div id="top"></div>
 <main class="wrap">
-  <div class="page-head">
-    <div class="crumbs"><a href="index.html">Главная</a> / Смета</div>
-    <h1 class="h1p">Смета мероприятия</h1>
-    <p class="muted">Предварительный расчёт по&nbsp;ценам с&nbsp;сайта. Менеджер проверит, добавит недостающее и&nbsp;перезвонит.</p>
-  </div>
+  <div class="crumbs"><a href="index.html">Главная</a> / Смета</div>
+  <h1 style="margin:0 16px 6px">Смета мероприятия</h1>
+  <p class="lead">Предварительный расчёт по&nbsp;ценам с&nbsp;сайта. Менеджер проверит, добавит недостающее и&nbsp;перезвонит.</p>
   <div class="smeta">
     <div>
-      <div class="lines" id="lines"></div>
-      <div class="calc" style="grid-template-columns:1fr;margin-top:16px">
-        <div class="in opts">
-          <div class="field"><label for="days">Сколько суток</label><input class="input" id="days" type="number" min="1" value="1"></div>
-          <div><span class="lbl">Где&nbsp;мероприятие</span><div class="seg" data-seg="place"><button class="on" data-v="city">В&nbsp;Краснодаре</button><button data-v="out">За&nbsp;городом</button></div></div>
-          <div class="field" id="kmBox"><label for="km">Километров от&nbsp;Краснодара</label><input class="input" id="km" type="number" min="0" value="50"></div>
-        </div>
+      <div class="panel" id="lines"></div>
+      <div class="opts panel">
+        <div><label class="lbl" for="days">Сколько суток</label><input class="input" id="days" type="number" min="1" value="1"></div>
+        <div><span class="lbl">Где&nbsp;мероприятие</span><div class="seg" data-seg="place"><button class="on" data-v="city">В&nbsp;Краснодаре</button><button data-v="out">За&nbsp;городом</button></div></div>
+        <div id="kmBox"><label class="lbl" for="km">Километров от&nbsp;Краснодара</label><input class="input" id="km" type="number" min="0" value="50"></div>
       </div>
     </div>
-    <aside class="side">
+    <aside class="side panel">
       <h3>Итого</h3>
-      <div id="sum" style="display:grid;gap:10px"></div>
-      <form class="form" style="padding:0;border:0;gap:12px">
+      <div id="sum" style="display:grid;gap:8px"></div>
+      <form class="form">
         <div class="fld"><label class="lbl" for="d">Дата мероприятия</label><input class="input" id="d" type="date"></div>
         <div class="fld"><label class="lbl" for="n">Имя</label><input class="input" id="n" required></div>
         <div class="fld"><label class="lbl" for="p">Телефон</label><input class="input" id="p" type="tel" required placeholder="+7"></div>
-        <button class="fld btn green" type="submit">Отправить смету менеджеру</button>
+        <button class="fld btn" type="submit">Отправить смету менеджеру</button>
         <div class="ok"><i class="ti ti-circle-check"></i><h3>Смета у&nbsp;менеджера</h3><p class="muted">Перезвоним, уточним площадку и&nbsp;пришлём счёт. Это&nbsp;демо: заявка никуда не&nbsp;уходит.</p></div>
       </form>
     </aside>

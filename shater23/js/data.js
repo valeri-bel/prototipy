@@ -197,3 +197,23 @@ window.REVIEWS = [
 
 /* Условия — shater23.ru, блоки «Доставка» и «Оплата» */
 window.TERMS = { deliveryCity: 1000, perKm: 25, prepay: 50 };
+
+/* Фото с беты (beta.shater23.ru/img) и со старого сайта (shater23.ru/pics) */
+window.IMG = {
+  pavilion34: "img/old-1.jpg",
+  pagoda5: "img/shater5x5pagoda.png",
+  pagoda3: "img/shater3x3pagoda.png",
+  arch6: "img/shater6x6arochny.png",
+  flagpole: "img/flags.png",
+  winder: "img/winders.png"
+};
+
+/* Полное меню беты — 19 позиций; у кого нет карточки в выборке, ссылка ведёт в раздел */
+window.MENU = [
+  { id: "promo", name: "Привлечь внимание", items: [["Флагштоки и флаги", "flagpole"], ["Виндеры", "winder"], ["Стойки", ""], ["Буклетницы", ""]] },
+  { id: "tents", name: "Шатры", items: [["Шатёр Малый 3×3 м, бежевый", ""], ["Шатёр Пагода 5×5 м, белый, стенки окна", "pagoda5"], ["Шатёр Пагода 3×3 м, белый", "pagoda3"], ["Шатёр Арочный 6×6 м, белый", "arch6"], ["Остекление шатров", ""]] },
+  { id: "furniture", name: "Мебель", items: [["Столы", "tables"], ["Стулья / Диваны", "chairs"], ["Полки и стеллажи", ""], ["Кресло-мешок", "beanbag"]] },
+  { id: "comfort", name: "Удобства", items: [["Кондиционеры", "aircon"], ["Обогреватели", "heater"], ["Кулеры с водой", ""], ["Кофемашина", ""], ["Освещение", "light"], ["Генераторы", "generator"]] }
+];
+
+window.WORKS = ["img/old-2.jpg", "img/old-3.jpg", "img/old-5.jpg", "img/old-6.jpg", "img/old-7.jpg", "img/old-8.jpg"];
