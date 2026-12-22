@@ -42,3 +42,16 @@ $('#copy').onclick = async e => {
   setTimeout(() => b.textContent = 'Скопировать сообщение', 2200);
 };
 update();
+
+/* бегун: выбранная зона заклеивается тейпом и сразу попадает в сборку приёма */
+const boxes = [...document.querySelectorAll('input[name=zone]')];
+function show(z) {
+  document.querySelectorAll('.tape').forEach(g => g.classList.toggle('on', g.dataset.z === z));
+  document.querySelectorAll('.zones button').forEach(b => b.setAttribute('aria-pressed', b.dataset.z === z));
+}
+document.querySelectorAll('.zones button').forEach(b => b.onclick = () => {
+  show(b.dataset.z);
+  boxes.forEach(i => i.checked = i.value === b.dataset.z);
+  update();
+});
+requestAnimationFrame(() => setTimeout(() => show('колено'), 250));
