@@ -9,7 +9,7 @@
   if (svc) {
     svc.innerHTML = K.services.map(function (s) {
       return '<a class="svc rv" href="' + s.link + '" style="text-decoration:none">' +
-        (s.img ? '<div class="ph pic"><img src="img/' + s.img + '.jpg" alt="' + esc(s.name) + '"></div>' : '<div class="ph"><i class="ti ' + s.icon + '"></i>Фото аппарата</div>') +
+        '<div class="ph"><i class="ti ' + s.icon + '"></i>Фото процедуры</div>' +
         '<div class="svc-body"><span class="tag">' + esc(s.tag) + '</span><h3>' + esc(ty(s.name)) + '</h3><p>' + esc(ty(s.text)) + '</p>' +
         '<div class="row"><span class="price need">цена — нужно от вас</span><i class="ti ti-arrow-right" style="color:var(--rose)"></i></div>' +
         '<span class="src">Источник: ' + esc(s.src) + '</span></div></a>';
