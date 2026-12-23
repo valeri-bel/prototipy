@@ -167,7 +167,6 @@ p { margin: 0 0 10px; }
 .pop:hover { transform: translateY(-8px) rotate(-.6deg); }
 .card.pop:hover .card-art { transform: none; }
 .pop .pack { border-radius: 18px; aspect-ratio: 1 / 1.1; overflow: visible; padding: 9% 7% 6%; }
-.pop .pack-photo img { filter: none; }
 .pop .star { position: absolute; top: 3%; right: 1%; width: 84px; aspect-ratio: 1; display: grid; place-content: center; text-align: center; background: var(--star); color: var(--star-ink, #fff); transform: rotate(10deg); transition: transform .5s cubic-bezier(.3,1.5,.5,1); clip-path: polygon(50.0% 0.0%,55.8% 9.4%,64.1% 2.0%,67.0% 12.7%,77.0% 7.9%,76.8% 19.0%,87.8% 17.3%,84.5% 27.8%,95.5% 29.2%,89.3% 38.4%,99.5% 42.9%,91.0% 50.0%,99.5% 57.1%,89.3% 61.6%,95.5% 70.8%,84.5% 72.2%,87.8% 82.7%,76.8% 81.0%,77.0% 92.1%,67.0% 87.3%,64.1% 98.0%,55.8% 90.6%,50.0% 100.0%,44.2% 90.6%,35.9% 98.0%,33.0% 87.3%,23.0% 92.1%,23.2% 81.0%,12.2% 82.7%,15.5% 72.2%,4.5% 70.8%,10.7% 61.6%,0.5% 57.1%,9.0% 50.0%,0.5% 42.9%,10.7% 38.4%,4.5% 29.2%,15.5% 27.8%,12.2% 17.3%,23.2% 19.0%,23.0% 7.9%,33.0% 12.7%,35.9% 2.0%,44.2% 9.4%); }
 .pop:hover .star { transform: rotate(-14deg) scale(1.08); }
 .pop .star b { font: 800 21px/1 var(--display); }
@@ -197,7 +196,7 @@ p { margin: 0 0 10px; }
 /* фото продукта на одноцветном фоне */
 .pack-photo { padding: 5%; }
 .pack-photo::after { display: none; }
-.pack-photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; filter: drop-shadow(-6px 14px 14px rgba(6,48,43,.32)); transition: transform .35s cubic-bezier(.3,1.5,.5,1); }
+.pack-photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; transition: transform .35s cubic-bezier(.3,1.5,.5,1); }
 .pack-photo + .flag { top: 14px; left: 14px; bottom: auto; right: auto; }
 .card:hover .pack-photo img { transform: scale(1.05) rotate(2deg); }
 
