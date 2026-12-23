@@ -32,11 +32,15 @@ main .method-continuum #method.method { padding-top: 0; }
 }
 #method .method-landscape .heading :is(h2, p) { text-align: left; }
 @media (max-width: 700px) {
-  #method .method-landscape { align-items: start; min-height: 530px; }
+  /* Высота картинки фиксирована: дверь занимает нижние 64% и всегда ниже текста */
+  #method .method-landscape { --scene: 400px; align-items: start; min-height: 0; }
   #method .method-landscape::before {
     background:
-      linear-gradient(180deg, #142236 3%, #142236c7 28%, transparent 58%),
-      url('./method-doorway.webp') 74% bottom / auto 76% no-repeat;
+      linear-gradient(180deg, #142236 calc(100% - var(--scene)), transparent calc(100% - var(--scene) * .66)),
+      url('./method-doorway.webp') 74% bottom / auto var(--scene) no-repeat;
   }
-  #method .method-landscape .heading { width: min(100%, 450px); }
+  #method .method-landscape .heading {
+    width: min(100%, 450px);
+    padding-bottom: calc(var(--scene) * .7);
+  }
 }
