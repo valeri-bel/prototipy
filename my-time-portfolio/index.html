@@ -7,8 +7,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=4">
 <title>My Time — протеиновые каши без сахара</title>
+<script>
+/* главная всегда открывается с первого экрана; «назад» из каталога возвращает на прежнее место */
+(function () {
+  var nav = (performance.getEntriesByType('navigation')[0] || {}).type || 'navigate';
+  if (nav === 'back_forward' || (nav === 'navigate' && location.hash)) return;
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  history.scrollRestoration = 'manual';
+  var top = function () { window.scrollTo({ top: 0, behavior: 'instant' }); };
+  var touched = false;
+  ['touchstart', 'wheel', 'keydown'].forEach(function (e) { addEventListener(e, function () { touched = true; }, { once: true, passive: true }); });
+  document.addEventListener('DOMContentLoaded', top);
+  addEventListener('load', function () { if (!touched) top(); setTimeout(function () { history.scrollRestoration = 'auto'; }, 300); });
+})();
+</script>
 </head>
 <body data-page="home">
 <header id="site-header"></header>
@@ -85,8 +99,8 @@
   </div>
 </section>
 <footer id="site-footer"></footer>
-<script src="js/typo.js?v=3"></script>
-<script src="js/data.js?v=3"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/typo.js?v=4"></script>
+<script src="js/data.js?v=4"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>
