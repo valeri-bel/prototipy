@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Миледи — анализ и предложение по сайту</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Роли цветов постоянные, значения — под клиента: акцент из логотипа или обложки группы */
+:root{
+  --sage:#5F5A8A; --sage-dark:#2B2940; --sage-ink:#4A4670; --gold:#A08A5E; --mint:#E0DDEE;
+  --bg:#F8F8FB; --paper:#fff; --ink:#2B2940; --muted:#646276; --line:#DDDBE6; --tint:#F0EFF6; --warn:#F6F2E8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:46px;margin-bottom:16px}
+h2{font-size:32px;margin:0 0 6px}
+h3{font-size:22px;margin:0 0 6px}
+p{margin:11px 0}
+.sub{color:var(--muted);font-size:14.5px}
+p.sub{max-width:72ch}
+header{background:var(--sage-dark);color:#fff;padding:56px 0 48px}
+header .eyebrow{letter-spacing:3.4px;text-transform:uppercase;font-size:12px;color:var(--mint);margin-bottom:18px}
+header h1{color:#fff;max-width:24ch}
+header p{color:#E6E5EE;max-width:64ch}
+header .sub{color:#B3B1C6;margin-top:20px}
+header a{color:#E6E5EE}
+section{padding:46px 0 6px}
+.sec-num{display:block;width:max-content;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;color:var(--sage);border-bottom:2px solid var(--sage);padding-bottom:5px;margin-bottom:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin:14px 0}
+.card .n{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:var(--sage);line-height:1;margin-bottom:6px}
+.grid.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.grid.two{grid-template-columns:1fr} h1{font-size:36px}}
+.adv{list-style:none;padding:0;margin:14px 0}
+.adv li{padding:11px 0 11px 26px;border-bottom:1px solid var(--line);position:relative}
+.adv li:before{content:"";position:absolute;left:4px;top:21px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.adv li:last-child{border:0}
+.why{background:var(--tint);border-left:3px solid var(--sage);border-radius:0 9px 9px 0;padding:11px 16px;margin-top:12px;font-size:15.5px}
+.seg{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 22px;margin:12px 0}
+.tag{display:inline-block;background:var(--tint);color:var(--sage-ink);font-size:12.5px;letter-spacing:.4px;padding:3px 11px;border-radius:999px;margin-bottom:8px}
+.src{color:var(--muted);font-size:14px;margin-top:2px}
+.note{background:var(--warn);border-radius:12px;padding:16px 20px;margin:18px 0;font-size:15.5px}
+.note strong{color:#7A5A22}
+ol.tasks{padding-left:22px}
+ol.tasks li{margin:12px 0}
+.cta{background:var(--sage-dark);color:#fff;border-radius:16px;padding:34px;text-align:center;margin:22px 0}
+.cta h3{color:#fff;font-size:28px}
+.cta a.btn{display:inline-block;background:var(--mint);color:var(--sage-dark);padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:14px}
+.cta .url{display:block;margin-top:13px;color:#D8D6E6;font-size:15px;word-break:break-all}
+.cta p{color:#DEDCEA;max-width:56ch;margin:0 auto}
+.offer{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin:14px 0}
+.offer-main{border:2px solid var(--sage);background:#FBFBFE}
+.badge{display:inline-block;background:var(--sage);color:#fff;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;padding:3px 11px;border-radius:6px;margin-bottom:9px}
+blockquote{margin:14px 0;padding:14px 20px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;font-style:italic;color:#353B36}
+footer{margin-top:56px;padding:30px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{max-width:70ch}
+footer a{color:var(--sage-dark)}
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  .wrap{max-width:100%;padding:0 14mm}
+  header{padding:16mm 0 11mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding:7mm 0 0}
+  h2{margin-top:2mm}
+  .adv li{padding:7px 0 7px 24px}
+  p{margin:8px 0}
+  .card,.seg,.offer,.cta,.note,.why,blockquote{page-break-inside:avoid;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h2,h3,.sec-num{page-break-after:avoid;break-after:avoid}
+  .card,.seg,.offer{padding:16px 20px;margin:10px 0}
+  .why{margin-top:9px;padding:9px 14px}
+  .cta{padding:24px;margin:16px 0}
+  footer{margin-top:28px;padding:18px 0 20px}
+  h1{font-size:28pt}h2{font-size:20pt}h3{font-size:14pt}
+  a{color:inherit;text-decoration:none}
+  li{break-inside:avoid}@page{margin:11mm 0}@page:first{margin-top:0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">Анализ и&nbsp;предложение · Валерия Белецкая</div>
+  <h1>Миледи: разбор салона, конкурентов и&nbsp;предложение по&nbsp;сайту</h1>
+  <p>Любовь, перед&nbsp;тем&nbsp;как&nbsp;что-то предлагать, я&nbsp;разобрала ваш&nbsp;салон глазами невесты: прочитала все&nbsp;35 отзывов на&nbsp;Яндекс Картах, свежие посты в&nbsp;Instagram*, карточки в&nbsp;2ГИС и&nbsp;Яндексе, прайс ателье. Отдельно посмотрела, где&nbsp;ещё&nbsp;в&nbsp;Анапе выбирают свадебное платье. Ниже&nbsp;— что&nbsp;я&nbsp;увидела и&nbsp;что&nbsp;предлагаю сделать.</p>
+  <p class="sub">Источники: <a href="https://www.instagram.com/svadbaanapa/">instagram.com/svadbaanapa</a>*, Яндекс Карты, 2ГИС, сайты салонов Анапы. Данные собраны 23 декабря 2026 года.</p>
+</div></header>
+<div class="wrap">
+<section>
+  <span class="sec-num">01 · Главные выводы</span>
+  <h2>Пять вещей, которые я&nbsp;увидела</h2>
+  <div class="card">
+    <div class="n">1</div>
+    <h3>Реклама в&nbsp;2ГИС ведёт невест по&nbsp;старому адресу</h3>
+    <p>По&nbsp;запросу «свадебный салон» 2ГИС показывает в&nbsp;Анапе пять мест, и&nbsp;«Миледи» стоит первой с&nbsp;пометкой «Реклама». Адрес в&nbsp;ней&nbsp;— Ленина, 158. На&nbsp;Яндексе у&nbsp;вас уже&nbsp;новый: Ленина, 30А, 2 этаж. Невеста, которая сравнит две карты, не&nbsp;поймёт, куда&nbsp;ехать.</p>
+  </div>
+  <div class="card">
+    <div class="n">2</div>
+    <h3>После&nbsp;переезда рейтинг остался на&nbsp;закрытой карточке</h3>
+    <p>На&nbsp;старой карточке Яндекса у&nbsp;вас 5,0, 47 оценок и&nbsp;35 отзывов, но&nbsp;в&nbsp;её&nbsp;заголовке написано «Больше не&nbsp;работает». На&nbsp;новой карточке&nbsp;— «Ещё&nbsp;нет&nbsp;отзывов» и&nbsp;нет&nbsp;ни&nbsp;одного фото. Кто находит вас впервые, видит пустое место вместо лучшей репутации.</p>
+  </div>
+  <div class="card">
+    <div class="n">3</div>
+    <h3>Ваши цены хвалят, но&nbsp;увидеть их&nbsp;негде</h3>
+    <p>12 из&nbsp;35 отзывов на&nbsp;Яндексе хвалят цены: «цены радуют», «цены здесь не&nbsp;кусаются», «цены приемлемые, не&nbsp;завышены». При&nbsp;этом цен на&nbsp;платья и&nbsp;прокат в&nbsp;открытых источниках я&nbsp;не&nbsp;нашла, раздел «Цены» в&nbsp;2ГИС пустой. А&nbsp;«Катрина Трофф» показывает цену у&nbsp;каждого платья на&nbsp;сайте.</p>
+  </div>
+  <div class="card">
+    <div class="n">4</div>
+    <h3>Запись держится на&nbsp;одном телефоне</h3>
+    <p>В&nbsp;августе 2024 года невеста записалась за&nbsp;неделю, приехала из&nbsp;другого города и&nbsp;никого не&nbsp;застала, а&nbsp;дозвониться не&nbsp;смогла. В&nbsp;том&nbsp;же месяце ещё&nbsp;один человек написал: «Не&nbsp;возможно дозвониться». Это&nbsp;два отзыва из&nbsp;35, но&nbsp;именно их&nbsp;читают перед&nbsp;поездкой.</p>
+  </div>
+  <div class="card">
+    <div class="n">5</div>
+    <h3>Главное отличие салона спрятано в&nbsp;ленте</h3>
+    <p>Своё ателье, химчистка, отпаривание на&nbsp;выезде, мастер, который приедет затянуть корсет, бесплатное хранение неделю до&nbsp;свадьбы. Всё это&nbsp;есть у&nbsp;вас в&nbsp;одном месте, но&nbsp;рассказано в&nbsp;отдельных постах Instagram*, который в&nbsp;России открывается только через&nbsp;VPN.</p>
+  </div>
+</section>
+<section>
+  <span class="sec-num">02 · Ваши преимущества</span>
+  <h2>Что&nbsp;у&nbsp;вас уже&nbsp;сильного</h2>
+  <p class="sub">Это&nbsp;не&nbsp;мои придумки: всё взято из&nbsp;ваших постов, прайса и&nbsp;отзывов невест.</p>
+  <ul class="adv">
+    <li><b>Рейтинг 5,0 на&nbsp;Яндексе.</b> 47 оценок и&nbsp;35 отзывов, самые ранние&nbsp;— за&nbsp;декабрь 2021 года.</li>
+    <li><b>Забота в&nbsp;сам день свадьбы.</b> «Любовь приехала ко&nbsp;мне в&nbsp;день свадьбы и&nbsp;помогла надеть платье, это&nbsp;было очень классно»,&nbsp;— пишет Оксана. О&nbsp;такой помощи рассказывают три невесты.</li>
+    <li><b>Своё ателье.</b> «Швея компетентная, с&nbsp;большим опытом, сделала все&nbsp;изменения в&nbsp;платье быстро, аккуратно и&nbsp;незаметно»,&nbsp;— пишет Валентина.</li>
+    <li><b>Понятный прайс на&nbsp;подгонку.</b> 16 услуг с&nbsp;ценами: укоротить лямки от&nbsp;800&nbsp;₽, обработать низ московским швом 3&nbsp;000&nbsp;₽.</li>
+    <li><b>Большой выбор.</b> «Объехала кучу салонов и&nbsp;только тут моя мечта сбылась»,&nbsp;— пишет Наталья.</li>
+    <li><b>Платье можно купить или&nbsp;взять напрокат.</b> Напрокат есть и&nbsp;украшения, и&nbsp;шубки: для&nbsp;январской свадьбы невесте подобрали шубку к&nbsp;платью.</li>
+    <li><b>Можно зайти без&nbsp;записи.</b> «Пришли без&nbsp;записи&nbsp;— сразу помогли, без&nbsp;ожидания»,&nbsp;— пишет Святослав.</li>
+    <li><b>Модели +size.</b> У&nbsp;вас есть отдельный пост с&nbsp;такими платьями и&nbsp;ателье, которое подгонит их&nbsp;по&nbsp;фигуре.</li>
+    <li><b>Подарки к&nbsp;платью.</b> Сертификаты на&nbsp;десерты и&nbsp;на&nbsp;скидку в&nbsp;«Абрау-Дюрсо», а&nbsp;к&nbsp;новой коллекции&nbsp;— корзина с&nbsp;шампанским.</li>
+  </ul>
+</section>
+<section>
+  <span class="sec-num">03 · Сейчас</span>
+  <h2>Что&nbsp;работает и&nbsp;что&nbsp;провисает</h2>
+  <div class="grid two"><div class="card"><h3>Работает</h3><ul class="adv">
+    <li>Рейтинг 5,0 и&nbsp;живые, подробные отзывы</li>
+    <li>Первое место в&nbsp;2ГИС по&nbsp;запросу «свадебный салон»</li>
+    <li>Посты с&nbsp;пользой: памятка о&nbsp;примерке, рассказ об&nbsp;услугах</li>
+    <li>Полный цикл: платье, подгонка, доставка, чистка</li>
+  </ul></div><div class="card"><h3>Провисает</h3><ul class="adv">
+    <li>Нет&nbsp;сайта: из&nbsp;карточки в&nbsp;2ГИС невесте некуда перейти</li>
+    <li>На&nbsp;двух картах разные адреса</li>
+    <li>Нет&nbsp;цен на&nbsp;платья и&nbsp;прокат, даже «от»</li>
+    <li>Записаться можно только звонком или&nbsp;сообщением</li>
+  </ul></div></div>
+</section>
+<section>
+  <span class="sec-num">04 · Конкуренты</span>
+  <h2>Где&nbsp;ещё&nbsp;в&nbsp;Анапе выбирают свадебное платье</h2>
+  <p>Я&nbsp;посмотрела все&nbsp;пять мест, которые 2ГИС показывает по&nbsp;запросу «свадебный салон». Сайт указан у&nbsp;трёх. Два из&nbsp;них открылись, их&nbsp;и&nbsp;разбираю подробнее.</p>
+  <div class="card"><span class="tag">есть сайт и&nbsp;запись</span>
+    <h3>«Катрина Трофф», Анапское шоссе, 30</h3>
+    <p class="src">katrina-troff.ru · 5,0 в&nbsp;2ГИС, 4 оценки</p>
+    <p>Каталог с&nbsp;ценами: на&nbsp;первой странице платья от&nbsp;35&nbsp;990&nbsp;₽. Запись на&nbsp;примерку через&nbsp;сайт, рассрочка 0% до&nbsp;двух месяцев, доставка. Коррекция по&nbsp;фигуре&nbsp;— «индивидуально», отпаривание от&nbsp;2&nbsp;000&nbsp;₽.</p>
+    <div class="why">У&nbsp;вас отпаривание платья от&nbsp;800&nbsp;₽ и&nbsp;прайс на&nbsp;подгонку с&nbsp;конкретными цифрами. На&nbsp;сайте это&nbsp;сравнение будет в&nbsp;вашу пользу.</div></div>
+  <div class="card"><span class="tag">интернет-магазин</span>
+    <h3>«Регина», ул.&nbsp;Лермонтова, 116Д</h3>
+    <p class="src">reginalove.ru · 4,5 в&nbsp;2ГИС, 19 оценок</p>
+    <p>Большой каталог по&nbsp;силуэтам, отдельный раздел «Большие размеры», корзина, доставка. Работают по&nbsp;предварительной записи.</p>
+    <div class="why">Каталог у&nbsp;них обширный, а&nbsp;у&nbsp;вас сильнее рейтинг и&nbsp;личная забота. Сайту «Миледи» достаточно показать лучшие платья и&nbsp;всё, что&nbsp;вы&nbsp;делаете для&nbsp;невесты после&nbsp;выбора.</div></div>
+  <div class="card"><span class="tag">сайт не&nbsp;открылся</span>
+    <h3>«Веста», Терская ул., 149</h3>
+    <p class="src">wvesta.ru · 4,9 в&nbsp;2ГИС, 48 оценок</p>
+    <p>Адрес сайта в&nbsp;карточке указан, но&nbsp;23 декабря страница у&nbsp;меня не&nbsp;открылась. Оценок в&nbsp;2ГИС у&nbsp;них больше, чем&nbsp;у&nbsp;вас: 48 против 20.</p>
+    <div class="why">Ваши 47 оценок на&nbsp;Яндексе сейчас лежат на&nbsp;закрытой карточке. Сайт соберёт отзывы в&nbsp;одном месте, и&nbsp;следующий переезд на&nbsp;них уже&nbsp;не&nbsp;повлияет.</div></div>
+  <div class="note"><strong>Кто на&nbsp;самом деле забирает поиск.</strong> Первое место в&nbsp;2ГИС у&nbsp;вас уже&nbsp;есть, вы&nbsp;за&nbsp;него платите. Но у&nbsp;двух соседей по&nbsp;списку есть кнопка на&nbsp;сайт, где&nbsp;видны платья и&nbsp;цены, а&nbsp;у&nbsp;вас путь заканчивается звонком.</div>
+</section>
+<section>
+  <span class="sec-num">05 · Невесты</span>
+  <h2>Кто к&nbsp;вам приходит</h2>
+  <div class="seg"><span class="tag">главный чек</span>
+    <h3>Невеста выбирает своё платье</h3>
+    <p>Смотрит фото вечером с&nbsp;телефона и&nbsp;хочет понять, какие есть модели, сколько стоит и&nbsp;когда&nbsp;можно прийти.</p></div>
+  <div class="seg"><span class="tag">прокат</span>
+    <h3>Невеста, которой платье нужно на&nbsp;один день</h3>
+    <p>Её&nbsp;вопрос: что&nbsp;можно взять напрокат, на&nbsp;каких условиях и&nbsp;есть&nbsp;ли к&nbsp;платью шубка и&nbsp;украшения.</p></div>
+  <div class="seg"><span class="tag">издалека</span>
+    <h3>Пара из&nbsp;другого города</h3>
+    <p>Одна невеста списалась с&nbsp;вами в&nbsp;декабре, а&nbsp;в&nbsp;январе приехала на&nbsp;роспись. Таким важно выбрать заранее и&nbsp;точно знать адрес и&nbsp;время.</p></div>
+  <div class="seg"><span class="tag">ателье</span>
+    <h3>Человек с&nbsp;готовым платьем</h3>
+    <p>Нужно укоротить, подогнать, отпарить. Вопрос один: сколько это&nbsp;стоит и&nbsp;успеете&nbsp;ли к&nbsp;дате.</p></div>
+  <div class="seg"><span class="tag">доверие</span>
+    <h3>Невеста, которая носит +size</h3>
+    <p>Хочет заранее увидеть, что&nbsp;её&nbsp;размер в&nbsp;салоне есть, чтобы&nbsp;не&nbsp;ехать зря.</p></div>
+</section>
+<section>
+  <span class="sec-num">06 · Логика сайта</span>
+  <h2>Что&nbsp;должен решать сайт</h2>
+  <ol class="tasks">
+    <li><b>Показать верный адрес.</b> Новый адрес, карта и&nbsp;маршрут в&nbsp;одном месте, на&nbsp;которое ведут реклама, карточки и&nbsp;соцсети.</li>
+    <li><b>Записать на&nbsp;примерку без&nbsp;звонка.</b> Невеста оставляет день и&nbsp;телефон в&nbsp;любое время, а&nbsp;вы&nbsp;перезваниваете, когда&nbsp;удобно.</li>
+    <li><b>Помочь выбрать до&nbsp;визита.</b> Она&nbsp;отмечает платья, которые понравились, и&nbsp;вы&nbsp;готовите их&nbsp;к&nbsp;её&nbsp;приходу.</li>
+    <li><b>Ответить на&nbsp;вопрос о&nbsp;цене.</b> Прайс ателье с&nbsp;расчётом, а&nbsp;когда&nbsp;будете готовы&nbsp;— цены «от» на&nbsp;платья и&nbsp;прокат.</li>
+    <li><b>Показать заботу целиком.</b> Подгонка, хранение, доставка, помощь в&nbsp;день свадьбы и&nbsp;чистка после&nbsp;неё&nbsp;— одной понятной историей.</li>
+    <li><b>Сохранить репутацию.</b> Отзывы остаются на&nbsp;вашем сайте, даже если&nbsp;карточка на&nbsp;карте снова сменится.</li>
+  </ol>
+</section>
+<section>
+  <span class="sec-num">07 · Прототип</span>
+  <h2>Чтобы&nbsp;не&nbsp;объяснять словами</h2>
+  <p>Я&nbsp;собрала прототип сайта «Миледи»: светлый, спокойный, с&nbsp;вашими платьями, прайсом и&nbsp;отзывами. На&nbsp;нём можно отметить платья для&nbsp;примерки, посчитать подгонку в&nbsp;ателье с&nbsp;учётом срочности и&nbsp;заполнить заявку.</p>
+  <p>Дальше проще один раз открыть и&nbsp;посмотреть.</p>
+  <div class="cta"><h3>Прототип сайта «Миледи»</h3>
+    <p>Открывается с&nbsp;компьютера и&nbsp;телефона, регистрация не&nbsp;нужна.</p>
+    <a class="btn" href="https://valeri-bel.github.io/prototipy/miledi/">Открыть прототип</a>
+    <span class="url">valeri-bel.github.io/prototipy/miledi</span></div>
+  <p class="sub">Честно: фото взяты из&nbsp;вашего Instagram*, наличие платьев показано для&nbsp;примера, цен на&nbsp;платья пока нет.&nbsp;Форма ничего не&nbsp;отправляет: это&nbsp;демонстрация, а&nbsp;не&nbsp;готовый сайт.</p>
+</section>
+<section>
+  <span class="sec-num">08 · Чем&nbsp;зацепить невесту</span>
+  <h2>Варианты, из&nbsp;которых можно выбрать</h2>
+  <div class="offer offer-main"><span class="badge">заложено в&nbsp;прототип</span>
+    <h3>А.&nbsp;«Отметьте платья, мы&nbsp;подготовим их&nbsp;к&nbsp;примерке»</h3>
+    <p>Невеста приходит уже&nbsp;со&nbsp;своим списком, а&nbsp;вы&nbsp;заранее знаете, что&nbsp;ей показать. Записаться после&nbsp;этого проще, чем&nbsp;просто позвонить и&nbsp;спросить, что&nbsp;есть.</p></div>
+  <div class="offer"><h3>Б. Скидка 20% при&nbsp;записи через&nbsp;сайт</h3>
+    <p>Такая скидка у&nbsp;вас уже&nbsp;стоит в&nbsp;рекламе 2ГИС. На&nbsp;сайте её&nbsp;можно привязать к&nbsp;заявке и&nbsp;описать условия одной фразой. Так&nbsp;станет видно, сколько невест пришло именно оттуда.</p></div>
+  <div class="offer"><h3>В.&nbsp;«Платье под&nbsp;ключ»</h3>
+    <p>Подгонка, отпаривание, доставка и&nbsp;мастер, который приедет затянуть корсет,&nbsp;— одним пакетом с&nbsp;одной ценой. Все&nbsp;услуги у&nbsp;вас уже&nbsp;есть, их&nbsp;остаётся собрать вместе.</p></div>
+  <div class="offer"><h3>Г. Примерка для&nbsp;невест из&nbsp;других городов</h3>
+    <p>Выбор платьев по&nbsp;переписке заранее и&nbsp;примерка в&nbsp;день приезда. Опыт с&nbsp;такими парами у&nbsp;вас есть, об&nbsp;этом пишут в&nbsp;отзывах.</p></div>
+</section>
+
+<footer><div class="wrap" style="padding:0">
+  <p>Данные собраны 23 декабря 2026 года: Instagram* салона, Яндекс Карты, 2ГИС, katrina-troff.ru, reginalove.ru. Цитаты из&nbsp;отзывов сокращены.</p>
+  <p>* Instagram принадлежит Meta, признанной в&nbsp;России экстремистской организацией и&nbsp;запрещённой.</p>
+  <p><b>Валерия Белецкая</b> — разработка сайтов для&nbsp;малого бизнеса. Прототип: valeri-bel.github.io/prototipy/miledi · <a href="KP-Миледи.pdf">PDF-версия этого документа</a></p>
+</div></footer>
+</div>
+</body>
+</html>
