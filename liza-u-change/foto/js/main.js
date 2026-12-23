@@ -26,9 +26,7 @@ function update() {
     + `Запрос: ${val('why')}${z.length ? ', зона: ' + z.join(', ') : ''}.\n`
     + (list.length ? `Нужно: ${list.join('; ')}.` : '');
   $('#copy').disabled = !list.length;
-  $('#hint').textContent = val('place') === 'на старте'
-    ? 'Расчёт по ценам приёма в Сириусе, апрель 2026.'
-    : 'Расчёт по ценам приёма в Сириусе, апрель 2026. Цены для Анапы нужны от тебя.';
+  $('#hint').textContent = 'Расчёт предварительный, точную стоимость подтвержу при записи.';
 }
 
 $('#form').addEventListener('change', update);
@@ -43,22 +41,18 @@ $('#copy').onclick = async e => {
 };
 update();
 
-/* бегун показывает тейпы на всех выбранных зонах */
+/* бегун: выбранная зона заклеивается тейпом и сразу попадает в сборку приёма */
 const boxes = [...document.querySelectorAll('input[name=zone]')];
-function tapes() {
-  document.querySelectorAll('.tape').forEach(g =>
-    g.classList.toggle('on', boxes.some(i => i.checked && i.value === g.dataset.z)));
+function show(z) {
+  document.querySelectorAll('.tape').forEach(g => g.classList.toggle('on', g.dataset.z === z));
+  document.querySelectorAll('.zones button').forEach(b => b.setAttribute('aria-pressed', b.dataset.z === z));
 }
-boxes.forEach(i => { i.checked = i.value === 'колено'; });
-$('#form').addEventListener('change', tapes);
-update();
-requestAnimationFrame(() => setTimeout(tapes, 250));
-
-/* карточка услуги сразу отмечает её в расчёте */
-document.querySelectorAll('[data-add]').forEach(a => a.addEventListener('click', () => {
-  $('#' + a.dataset.add).checked = true;
+document.querySelectorAll('.zones button').forEach(b => b.onclick = () => {
+  show(b.dataset.z);
+  boxes.forEach(i => i.checked = i.value === b.dataset.z);
   update();
-}));
+});
+requestAnimationFrame(() => setTimeout(() => show('колено'), 250));
 
 /* карусель веером: карточки стоят на большой окружности */
 document.querySelectorAll('.fan').forEach(fan => {
@@ -91,3 +85,17 @@ document.querySelectorAll('.fan').forEach(fan => {
   place();
   requestAnimationFrame(() => requestAnimationFrame(() => fan.classList.add('ready')));
 });
+
+/* отзывы: карточки в одну линию */
+{
+  const line = $('#line'), btns = document.querySelectorAll('.revs .ctrl button');
+  const step = () => line.children[1].offsetLeft - line.children[0].offsetLeft;
+  const state = () => {
+    btns[0].disabled = line.scrollLeft < 8;
+    btns[1].disabled = line.scrollLeft > line.scrollWidth - line.clientWidth - 8;
+  };
+  btns.forEach(b => b.onclick = () => line.scrollBy({ left: b.dataset.dir * step(), behavior: 'smooth' }));
+  line.addEventListener('scroll', state, { passive: true });
+  window.addEventListener('resize', state);
+  state();
+}
