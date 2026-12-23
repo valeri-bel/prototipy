@@ -26,7 +26,7 @@ var PRODUCTS = [
     pack: '9 пакетиков по 55 г', n: 9, weight: 495, price: 1150, color: 'oat', img: 'img/products/ovs-klass.webp', bg: '#fff0c4', frame: '#ffc845', star: '#ff7247', starInk: 1, badge: ['36%', 'белка'], note: 'Овсяные хлопья с молочным белком. Без сахара.',
     composition: 'Овсяные хлопья, ' + BASEMIX, src: 'mono/ovsyanaya-klassicheskaya.html' },
   { id: 'ovs-kokos', group: 'mono', cereals: ['oat'], name: 'Овсяная — Нежный кокос', short: 'Овсяная', flavor: 'Нежный кокос',
-    pack: '9 пакетиков по 55 г', n: 9, weight: 495, price: 1150, color: 'oat', img: 'img/products/ovs-kokos.webp', bg: '#ffd6ec', frame: '#ff5cb1', star: '#ffc845', starInk: 1, badge: ['Без', 'сахара'], note: 'Овсяные хлопья с молочным белком и кокосом.', ask: 'Состав вкусовой добавки',
+    pack: '9 пакетиков по 55 г', n: 9, weight: 495, price: 1150, color: 'oat', img: 'img/products/ovs-kokos.webp', bg: '#ffd6ec', frame: '#ff5cb1', star: '#ffc845', starInk: 1, badge: ['Без', 'сахара'], note: 'Овсяные хлопья с молочным белком и кокосом.',
     composition: 'Овсяные хлопья, ' + BASEMIX, src: 'mono/ovsyanaya-nezhnyj-kokos.html' },
   { id: 'grech', group: 'mono', cereals: ['buck'], name: 'Гречневая — Классическая', short: 'Гречневая', flavor: 'Классическая',
     pack: '9 пакетиков по 55 г', n: 9, weight: 495, price: 1250, color: 'buck', hit: true, img: 'img/products/grech.webp', bg: '#e9f7c6', frame: '#b9e45c', star: '#ff3ea5', badge: ['Хит', 'продаж'], note: 'Гречневые хлопья с молочным белком. Без сахара.',
@@ -39,7 +39,7 @@ var PRODUCTS = [
     composition: 'Кукурузные хлопья, ' + BASEMIX, src: 'mono/kukuruznaya-klassicheskaya.html' },
 
   { id: 'shtrudel', group: 'mono', cereals: ['oat'], name: 'Овсяная — Яблочный штрудель', short: 'Овсяная', flavor: 'Яблочный штрудель',
-    pack: '9 пакетиков по 55 г', n: 9, weight: 495, price: 1250, color: 'berry', img: 'img/products/shtrudel.webp', bg: '#fff0c4', frame: '#ffc845', star: '#ff7247', starInk: 1, badge: ['Хит', 'продаж'], note: 'Овсяные хлопья с молочным белком и яблоком.', hit: true, ask: 'Состав вкусовой добавки',
+    pack: '9 пакетиков по 55 г', n: 9, weight: 495, price: 1250, color: 'berry', img: 'img/products/shtrudel.webp', bg: '#fff0c4', frame: '#ffc845', star: '#ff7247', starInk: 1, badge: ['Хит', 'продаж'], note: 'Овсяные хлопья с молочным белком и яблоком.', hit: true,
     composition: 'Овсяные хлопья, ' + BASEMIX, src: 'mono/ovsyanaya-yablochnyj-shtrudel.html' },
 
   { id: 'boks', group: 'assorti', cereals: ['oat','rice','millet','buck','corn'], name: 'Ассорти: пять круп', short: 'Ассорти', flavor: 'Пять круп',

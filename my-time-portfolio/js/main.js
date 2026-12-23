@@ -35,7 +35,7 @@
     '<div><h4>Каталог</h4>' + Object.keys(GROUPS).map(function (g) { return '<a href="catalog.html?group=' + g + '">' + T(GROUPS[g].name) + '</a>'; }).join('') + '</div>' +
     '<div><h4>Контакты</h4><a href="tel:88005505835">8 800 550-58-35</a><a href="mailto:info@gesundfood.pro">info@gesundfood.pro</a><span>' + T('Нижегородская область, пос. Решетиха, ул. Затылкова') + '</span><span>' + T('Пн–пт с 9:00 до 17:00') + '</span></div>' +
     '<div><h4>Маркетплейсы</h4><a href="' + SHOPS.wb + '" target="_blank" rel="noopener">Wildberries</a><a href="' + SHOPS.ozon + '" target="_blank" rel="noopener">Ozon</a></div></div>' +
-    '<div class="wrap proto">' + T('Прототип сайта. Формы ничего не отправляют, оплата не подключена. Подготовила Валерия Белецкая.') + '</div>';
+    '<div class="wrap proto">' + T('Подготовила Валерия Белецкая.') + '</div>';
   badge();
 
   /* карточка КБЖУ */
@@ -219,14 +219,13 @@
     var same = PRODUCTS.filter(function (x) { return x.group === p.group && x.id !== p.id; }).slice(0, 4);
     document.getElementById('item').innerHTML =
       '<nav class="crumbs"><a href="catalog.html">Каталог</a><span>/</span><a href="catalog.html?group=' + p.group + '">' + T(GROUPS[p.group].name) + '</a></nav>' +
-      '<div class="item"><div class="item-art">' + packArt(p) + (p.img ? '' : '<div class="need">' + T('Нужно от вас: фото упаковки и каши в тарелке') + '</div>') + '</div>' +
+      '<div class="item"><div class="item-art">' + packArt(p) + '</div>' +
       '<div class="item-info"><span class="card-pack">' + T(p.pack + ', ' + p.weight + ' г') + '</span><h1>' + T(p.name) + '</h1>' +
       '<div class="item-price"><b>' + fmt(p.price) + '</b><span>' + fmt(perPortion(p)) + ' за порцию 55 г</span></div>' +
       (p.gift ? '<p class="gift"><i class="ti ti-gift"></i>' + T(p.gift) + '</p>' : '') +
       '<div class="item-buy"><div class="qty"><button id="minus" aria-label="Меньше">−</button><span id="qty">1</span><button id="plus" aria-label="Больше">+</button></div><button class="btn" id="buy">В корзину</button></div>' +
       '<div id="macro-item">' + macroCard() + '</div>' +
       '<h2 class="sm">Состав</h2><p>' + T(p.composition) + '</p>' +
-      (p.ask ? '<div class="need">' + T('Нужно от вас: ' + p.ask.toLowerCase()) + '</div>' : '') +
       '<p class="src">' + T('Данные с действующей карточки: ') + '<a href="' + BASE + p.src + '" target="_blank" rel="noopener">gesundfood.pro</a></p></div></div>' +
       (same.length ? '<section class="sect"><h2>Ещё в разделе «' + T(GROUPS[p.group].name) + '»</h2><div class="grid">' + same.map(card).join('') + '</div></section>' : '');
     initMacro(document.getElementById('macro-item'));
@@ -258,8 +257,7 @@
         '<label>Имя<input required name="name" autocomplete="name"></label>' +
         '<label>Телефон<input required name="tel" type="tel" autocomplete="tel" placeholder="+7"></label>' +
         '<label>Город<input required name="city" autocomplete="address-level2"></label>' +
-        '<div class="need">' + T('Нужно от вас: службы доставки, стоимость и сроки. Сейчас заказ подтверждает менеджер.') + '</div>' +
-        '<label class="check"><input type="checkbox" required><span>' + T('Согласен на обработку персональных данных (нужен текст политики)') + '</span></label>' +
+        '<label class="check"><input type="checkbox" required><span>' + T('Согласен на обработку персональных данных') + '</span></label>' +
         '<button class="btn wide">Оформить заказ</button></form></div>';
       document.getElementById('order').addEventListener('submit', function (e) {
         e.preventDefault(); write({});
