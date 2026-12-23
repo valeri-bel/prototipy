@@ -1,0 +1,96 @@
+main #concerns.concerns {
+  padding: clamp(24px, 5vw, 72px) 0;
+  background:
+    linear-gradient(73deg, transparent 33%, #a7bfd636 53%, transparent 76%),
+    radial-gradient(ellipse at 98% 90%, #7795b988, transparent 51%),
+    linear-gradient(140deg, #34465c, #172436 62%, #3b5068);
+}
+#concerns::before { content: none; }
+#concerns .concerns-panel {
+  width: 100%;
+  max-width: none;
+  padding: clamp(24px, 4vw, 58px) clamp(20px, 6vw, 110px) 28px;
+  box-sizing: border-box;
+}
+#concerns .concerns-heading {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  margin: 0 auto;
+  padding: clamp(26px, 6vw, 65px) 12px 0;
+  border-top: 1px solid #d5e1ef42;
+}
+#concerns .concerns-heading :is(small, h2, p) { text-align: center; }
+#concerns .concerns-heading small { color: #c1cbd8; }
+#concerns .concerns-heading h2 {
+  margin: 12px auto 0;
+  max-width: 650px;
+  color: #f6f7fa;
+  font: 400 clamp(35px, 5.2vw, 58px)/1.07 Jost, sans-serif;
+  letter-spacing: -.025em;
+  text-transform: none;
+  text-wrap: balance;
+}
+#concerns .concerns-heading p {
+  margin: 14px auto 0;
+  max-width: 360px;
+  color: #d7dfe7;
+  font-size: clamp(16px, 2vw, 22px);
+  line-height: 1.24;
+  text-wrap: balance;
+}
+#concerns .concerns-heading .concerns-cue {
+  max-width: 46ch;
+  margin-top: clamp(20px, 3vw, 36px);
+}
+#concerns .concerns-arrow {
+  display: block;
+  width: 38px;
+  height: 42px;
+  margin: 9px auto 16px;
+  fill: none;
+  stroke: #f2f5fa;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#concerns .concerns-symptoms { display: grid; gap: clamp(13px, 2.4vw, 28px); }
+#concerns .concerns-chain {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  gap: clamp(6px, 1.2vw, 18px);
+  list-style: none;
+  --pill: #bdcfe3bc;
+}
+#concerns .concerns-chain:nth-child(odd) { --pill: #d6e5f2d4; }
+#concerns .concerns-chain li {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  min-height: clamp(53px, 8vw, 86px);
+  padding: 10px clamp(4px, 1.3vw, 16px);
+  border-radius: 999px;
+  background: var(--pill);
+  color: #101f30;
+  font-size: clamp(12px, 2vw, 22px);
+  line-height: 1.12;
+  text-align: center;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #concerns .concerns-chain li {
+    transition: transform 280ms ease, background-color 280ms ease;
+  }
+  #concerns .concerns-chain li:hover {
+    z-index: 1;
+    transform: translateY(10px) rotate(-5deg);
+    background-color: #d6e5f2e8;
+  }
+  #concerns .concerns-chain li:nth-child(even):hover {
+    transform: translateY(6px) rotate(5deg);
+  }
+  #concerns .concerns-chain:nth-child(even) li:last-child:hover {
+    transform: translateY(16px) rotate(8deg);
+  }
+}

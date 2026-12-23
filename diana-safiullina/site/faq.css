@@ -1,0 +1,62 @@
+main #faq.faq {
+  color: #172635;
+  background: radial-gradient(ellipse 66% 64% at 91% 0%, #aebfcb 0%, #cbd6dd 45%, transparent 100%), #edecea;
+  padding-block: clamp(56px, 9vw, 128px);
+}
+#faq .form-layout {
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 6vw, 94px);
+}
+#faq h2 {
+  margin: 0;
+  color: #223644;
+  font: 400 clamp(44px, 7vw, 104px)/.98 Georgia, serif;
+  letter-spacing: -.055em;
+  text-transform: none;
+}
+#faq .faq-scroll {
+  max-height: 346px;
+  overflow-y: auto;
+  scroll-snap-type: y proximity;
+  scroll-padding-block: 4px;
+  scrollbar-gutter: stable;
+  scrollbar-color: #536878 #dce1e4;
+  border-block: 1px solid #53687866;
+}
+#faq .faq-scroll details {
+  scroll-snap-align: start;
+  margin: 0;
+  padding: 0 16px 0 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+#faq .faq-scroll details + details { border-top: 1px solid #5368784d; }
+#faq .faq-scroll summary {
+  color: #223644;
+  font-size: clamp(18px, 2vw, 25px);
+  line-height: 1.25;
+  padding: 21px 2px;
+}
+#faq .faq-scroll p {
+  margin: 0;
+  padding: 0 16px 20px 2px;
+  color: #344b5c;
+  font-size: 16px;
+  line-height: 1.48;
+}
+#faq .faq-scroll:focus-visible, #faq summary:focus-visible {
+  outline: 2px solid #344b5c;
+  outline-offset: -2px;
+}
+@media (max-width: 700px) {
+  #faq .form-layout { grid-template-columns: 1fr; }
+  #faq .faq-scroll { max-height: min(440px, 63svh); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #faq .faq-scroll { scroll-snap-type: none; }
+}

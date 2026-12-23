@@ -1,0 +1,42 @@
+main .method-continuum {
+  background: linear-gradient(180deg, #192b40 0%, #142236 52%, #142236 100%);
+}
+main .method-continuum #picker,
+main .method-continuum #method.method {
+  background: transparent;
+}
+main .method-continuum #picker { padding-bottom: 0; }
+main .method-continuum #method.method { padding-top: 0; }
+#method .method-landscape {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: clamp(390px, 42vw, 710px);
+}
+#method .method-landscape::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #14223675, transparent 60%),
+    url('./method-doorway.webp') 66% center / cover no-repeat;
+  mask-image: linear-gradient(180deg, transparent, #000 19% 78%, transparent);
+}
+#method .method-landscape .heading {
+  width: min(45%, 530px);
+  margin: 0;
+  padding-block: 36px;
+  text-align: left;
+}
+#method .method-landscape .heading :is(h2, p) { text-align: left; }
+@media (max-width: 700px) {
+  #method .method-landscape { align-items: start; min-height: 530px; }
+  #method .method-landscape::before {
+    background:
+      linear-gradient(180deg, #142236 3%, #142236c7 28%, transparent 58%),
+      url('./method-doorway.webp') 74% bottom / auto 76% no-repeat;
+  }
+  #method .method-landscape .heading { width: min(100%, 450px); }
+}

@@ -1,0 +1,30 @@
+main #formats.formats {
+  background: #fff;
+  color: #172635;
+  padding-bottom: clamp(24px, 3.2vw, 46px);
+}
+main #formats h2,
+main #formats .format h3,
+main #formats .format .meta { color: #172635; }
+main #formats .glass.format {
+  background: #eaf0f5;
+  color: #263d50;
+  backdrop-filter: none;
+}
+main #formats .format p { color: #263d50; }
+main #formats .format small { color: #425c70; }
+main #formats .format a.btn {
+  background: #d2dfeb;
+  color: #172635;
+  text-shadow: none;
+  backdrop-filter: none;
+}
+main #formats .format a.btn:hover { background: #c1d3e2; }
+main #formats .format a.btn:focus-visible {
+  outline: 2px solid #354e67;
+  outline-offset: 3px;
+}
+main #picker {
+  background: #192b40;
+  padding-top: clamp(25px, 3.2vw, 46px);
+}

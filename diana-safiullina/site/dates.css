@@ -1,0 +1,81 @@
+main #dates.dates {
+  background: radial-gradient(ellipse 66% 64% at 91% 0%, #aebfcb 0%, #cbd6dd 45%, transparent 100%), #edecea;
+  color: #0a0a0a;
+  padding-block: clamp(40px, 6vw, 88px);
+}
+#dates .wrap { max-width: none; }
+main #dates .heading { margin: 0 0 clamp(22px, 4vw, 48px); }
+main #dates h2 {
+  margin: 0;
+  color: #223644;
+  font: 400 clamp(30px, 5vw, 67px)/1.08 Georgia, 'Times New Roman', serif;
+  letter-spacing: -.025em;
+  text-transform: none;
+  text-align: left;
+}
+#dates .dates-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(10px, 3vw, 48px);
+  border-bottom: 1px solid #5368784d;
+}
+#dates .date-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  column-gap: 12px;
+  row-gap: 3px;
+  align-items: center;
+  min-height: 72px;
+  padding: 8px 10px 8px 2px;
+}
+#dates .date-row { border-top: 1px solid #53687833; }
+#dates .date-row h3 {
+  color: #152431;
+  font: 300 clamp(20px, 2.45vw, 34px)/1.07 Jost, sans-serif;
+  letter-spacing: -.025em;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+#dates .date-detail { display: contents; }
+#dates .date-detail p {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0;
+  color: #435767;
+  font-size: 13px;
+  line-height: 1.25;
+}
+#dates .date-detail a.btn:not(:disabled) {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: inline-flex;
+  width: auto;
+  height: auto;
+  min-height: 36px;
+  padding: 5px 13px;
+  border: 1px solid #536878;
+  border-radius: 999px;
+  background: transparent;
+  backdrop-filter: none;
+  color: #243746;
+  font-size: 12px;
+  font-weight: 400;
+}
+#dates .date-detail a.btn:hover { border-color: #223644; }
+#dates .dates-note { margin-top: 20px; color: #435767; }
+#dates :focus-visible { outline: 2px solid #435767; outline-offset: -2px; }
+@media (max-width: 1050px) {
+  #dates .date-row {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 120px;
+    align-content: center;
+  }
+  #dates .date-detail a.btn:not(:disabled) {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+    max-width: 100%;
+    white-space: normal;
+    margin-top: 5px;
+  }
+}
