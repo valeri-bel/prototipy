@@ -43,15 +43,51 @@ $('#copy').onclick = async e => {
 };
 update();
 
-/* бегун: выбранная зона заклеивается тейпом и сразу попадает в сборку приёма */
+/* бегун показывает тейпы на всех выбранных зонах */
 const boxes = [...document.querySelectorAll('input[name=zone]')];
-function show(z) {
-  document.querySelectorAll('.tape').forEach(g => g.classList.toggle('on', g.dataset.z === z));
-  document.querySelectorAll('.zones button').forEach(b => b.setAttribute('aria-pressed', b.dataset.z === z));
+function tapes() {
+  document.querySelectorAll('.tape').forEach(g =>
+    g.classList.toggle('on', boxes.some(i => i.checked && i.value === g.dataset.z)));
 }
-document.querySelectorAll('.zones button').forEach(b => b.onclick = () => {
-  show(b.dataset.z);
-  boxes.forEach(i => i.checked = i.value === b.dataset.z);
+boxes.forEach(i => { i.checked = i.value === 'колено'; });
+$('#form').addEventListener('change', tapes);
+update();
+requestAnimationFrame(() => setTimeout(tapes, 250));
+
+/* карточка услуги сразу отмечает её в расчёте */
+document.querySelectorAll('[data-add]').forEach(a => a.addEventListener('click', () => {
+  $('#' + a.dataset.add).checked = true;
   update();
+}));
+
+/* карусель веером: карточки стоят на большой окружности */
+document.querySelectorAll('.fan').forEach(fan => {
+  const cards = [...fan.children], n = cards.length;
+  let cur = 0, startX = null, moved = false;
+  const place = () => cards.forEach((c, i) => {
+    let k = ((i - cur) % n + n) % n;
+    if (k > n / 2) k -= n;
+    c.style.setProperty('--k', k);
+    c.style.zIndex = 10 - Math.abs(k);
+    c.classList.toggle('cur', k === 0);
+    c.classList.toggle('off', Math.abs(k) > 2);
+    c.setAttribute('aria-hidden', k !== 0);
+  });
+  const go = d => { cur = (cur + d + n) % n; place(); };
+  fan.parentElement.querySelectorAll('.ctrl button').forEach(b => b.onclick = () => go(+b.dataset.dir));
+  fan.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') go(-1);
+    if (e.key === 'ArrowRight') go(1);
+  });
+  fan.addEventListener('pointerdown', e => { startX = e.clientX; moved = false; });
+  window.addEventListener('pointerup', e => {
+    if (startX === null) return;
+    const d = e.clientX - startX;
+    startX = null;
+    if (Math.abs(d) > 40) { moved = true; go(d < 0 ? 1 : -1); }
+  });
+  window.addEventListener('pointercancel', () => { startX = null; });
+  cards.forEach((c, i) => c.addEventListener('click', () => { if (!moved) { cur = i; place(); } }));
+  place();
+  requestAnimationFrame(() => requestAnimationFrame(() => fan.classList.add('ready')));
 });
-requestAnimationFrame(() => setTimeout(() => show('колено'), 250));
