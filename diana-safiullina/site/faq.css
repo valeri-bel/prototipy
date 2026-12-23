@@ -56,6 +56,8 @@ main #faq.faq {
 @media (max-width: 700px) {
   #faq .form-layout { grid-template-columns: 1fr; }
   #faq .faq-scroll { max-height: min(440px, 63svh); }
+  #faq .faq-scroll summary { font-weight: 500; }
+  #faq .faq-scroll p { font-weight: 300; }
 }
 @media (prefers-reduced-motion: reduce) {
   #faq .faq-scroll { scroll-snap-type: none; }

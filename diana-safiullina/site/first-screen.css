@@ -123,3 +123,9 @@ main #top.first-screen {
   .first-screen .intro h1 { font-size: clamp(37px, 10.1vw, 60px); }
   .hero.first-screen .hero-orbits { inset: -2% -10% auto; width: 120%; transform: none; }
 }
+@media (max-width: 767px) {
+  .first-screen .actions { align-items: flex-start; }
+  main #top.first-screen .actions a.btn { justify-content: flex-start; text-align: left; }
+  /* Иконка 19px стоит по центру зоны 44px: сдвиг ставит её на одну линию с текстом */
+  .first-screen .hero-social { margin-left: -12px; }
+}
