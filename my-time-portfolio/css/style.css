@@ -185,12 +185,6 @@ p { margin: 0 0 10px; }
   .btn-pill { width: 46px; padding: 0; justify-content: center; }
   .btn-pill span { display: none; }
 }
-@media (min-width: 1101px) {
-  #hits { padding-bottom: 52px; }
-  #hits .card:nth-child(2) { translate: 0 36px; }
-  #hits .card:nth-child(3) { translate: 0 12px; }
-  #hits .card:nth-child(4) { translate: 0 52px; }
-}
 @media (min-width: 521px) and (max-width: 1100px) { #hits { grid-template-columns: repeat(2, 1fr); } }
 
 /* фото продукта на одноцветном фоне */
